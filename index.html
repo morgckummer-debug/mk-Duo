@@ -3,66 +3,65 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no"/>
-<title>DUO-MK</title>
+<title>Baby MK-DUO</title>
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#c07a52">
+<meta name="theme-color" content="#7a55a3">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="DUO-MK">
+<meta name="apple-mobile-web-app-title" content="Baby MK-DUO">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,ital,wght@9..144,0,400;9..144,0,500;9..144,1,400&family=DM+Sans:wght@400;500;600;700&family=Comfortaa:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
 <style>
 /* ── Tokens ── */
 :root{
-  --bg:#f2e8dc;
-  --peach:#f4c8a8;--pd:#d99570;--pd2:#c07a52;
+  --bg:#f7f2ea;
+  --peach:#f6cfdc;--pd:#7a55a3;--pd2:#5b3a7d;
+  --lilac:#c9b3e0;--lilac-soft:#e7dcf3;--pink:#e8b7c8;--pink-soft:#f9e8ee;
   --blue:#b9c8d6;--bd:#6f8ba3;
-  --track:var(--blue);--track2:var(--bd);
-  --rose:#f0c9c0;
-  --alert:#c14f3c;--alert-bg:#f7ded6;
-  --good:#5f8f5a;--good-bg:#dfead9;
-  --amber:#dea63f;--amber-bg:#f6e6c4;
-  --pfe-lo:#d4a394;--pfe-mid:#e8d19f;--pfe-ok:#a3bd97;
-  --cream:#f8edd9;--cream2:#f0e0c4;
-  --ink:#3a2e2a;--ink2:#6b574e;--ink3:#9a8678;
-  --surf:#f8edd9;--surf2:#efe0c4;--surfs:#fdf5ea;
-  --line:rgba(58,46,42,.10);--line2:rgba(58,46,42,.18);
-  --co:8px 12px 28px rgba(168,134,100,.22),-4px -4px 16px rgba(255,250,240,.6);
-  --cs:4px 6px 14px rgba(168,134,100,.18),-3px -3px 10px rgba(255,250,240,.5);
-  --ci:inset 3px 3px 8px rgba(168,134,100,.16),inset -3px -3px 8px rgba(255,250,240,.55);
-  --r:20px;--rl:28px;--pill:999px;
+  --track:var(--lilac);--track2:var(--pd);
+  --rose:#f9e8ee;
+  --alert:#b8483a;--alert-bg:#f7ded6;
+  --good:#5f7d5a;--good-bg:#e6efe2;
+  --amber:#a97a1f;--amber-bg:#f7ecd4;
+  --pfe-lo:#d9a5b8;--pfe-mid:#e8d19f;--pfe-ok:#a9c79f;
+  --cream:#fffdf9;--cream2:#f3ecf7;
+  --ink:#3d2c4e;--ink2:#6d5b80;--ink3:#7d6a94;
+  --surf:#f3ecf7;--surf2:#e7dcf3;--surfs:#fffdf9;
+  --btn-grad:linear-gradient(135deg,#f6cfdc,#dcc7f0);--btn-ink:#4a2d6b;
+  --line:rgba(91,58,125,.10);--line2:rgba(91,58,125,.18);
+  --co:0 14px 36px rgba(91,58,125,.12);
+  --cs:0 6px 18px rgba(91,58,125,.10);
+  --ci:inset 2px 2px 6px rgba(91,58,125,.10),inset -2px -2px 6px rgba(255,255,255,.7);
+  --r:20px;--rl:26px;--pill:999px;
   --nav-h:68px;
   --trans:all .22s cubic-bezier(.22,.68,0,1.2);
 }
 
 /* ── Dark mode ── */
 [data-dark]{
-  --bg:#1e1812;
-  --peach:#c8845a;--pd:#b06a40;--pd2:#a05830;
-  --blue:#3d5568;--bd:#5a7a96;
-  --rose:#7a4a42;
+  --bg:#1d1626;
+  --peach:#a8577f;--pd:#c9a8e8;--pd2:#d9c2f0;
+  --lilac:#7a5fa3;--lilac-soft:#3a2c52;--pink:#d99ab2;--pink-soft:#3d2a38;
+  --blue:#3d5568;--bd:#7d9bb6;
+  --rose:#3d2a38;
   --alert:#e2735c;--alert-bg:#3a231e;
-  --good:#7fae74;--good-bg:#233524;
-  --amber:#c99a4e;--amber-bg:#3a2e18;
+  --good:#a9c79f;--good-bg:#2c3a2a;
+  --amber:#e3c07e;--amber-bg:#3d3320;
   --pfe-lo:#a97d6c;--pfe-mid:#b8a56e;--pfe-ok:#7a9470;
-  --cream:#2a211a;--cream2:#322719;
-  --ink:#f0e4d4;--ink2:#c4aa94;--ink3:#8a7060;
-  --surf:#251e17;--surf2:#2e2418;--surfs:#332820;
-  --co:8px 12px 28px rgba(0,0,0,.45),-2px -2px 10px rgba(80,55,30,.15);
-  --cs:4px 6px 14px rgba(0,0,0,.4),-2px -2px 8px rgba(80,55,30,.1);
-  --ci:inset 3px 3px 8px rgba(0,0,0,.3),inset -3px -3px 8px rgba(80,55,30,.12);
+  --cream:#2a2038;--cream2:#332747;
+  --ink:#f0e8f7;--ink2:#cdbbdd;--ink3:#a893c2;
+  --surf:#332747;--surf2:#3a2c52;--surfs:#2a2038;
+  --btn-grad:linear-gradient(135deg,#a8577f,#6d4a9a);--btn-ink:#fff;
+  --line:rgba(201,168,232,.16);--line2:rgba(201,168,232,.26);
+  --co:0 14px 36px rgba(0,0,0,.35);
+  --cs:0 6px 18px rgba(0,0,0,.3);
+  --ci:inset 2px 2px 6px rgba(0,0,0,.3),inset -2px -2px 6px rgba(201,168,232,.06);
 }
 
-/* ── Tema menina (rosa/lilás) ── */
-[data-girl]{
-  --peach:#f7c9e3;--pd:#d98fc4;--pd2:#b866a3;
-  --track:var(--peach);--track2:var(--pd);
-}
-[data-dark][data-girl]{
-  --peach:#a8577f;--pd:#9a4a8f;--pd2:#7f3d78;
-}
+/* ── Tema menina (legado, não usado: a marca fica sempre lilás/rosa) ── */
+[data-girl]{--track:var(--pink);--track2:#c0668f}
 
 /* ── Cor dos bebês (anel de IG, linha do tempo, gráfico de peso) ──
    Só tinge --track/--track2 (os "acentos do bebê"), nunca --peach — a cor de
@@ -72,10 +71,13 @@
    anel e a linha do tempo já são um gradiente de --track pra --track2, basta
    ir de azul (--track) a rosa (--track2) que o degradê sai sozinho. */
 [data-babies="girls"],[data-babies="mixed"]{
-  --pinkAcc:#f7c9e3;--pinkAcc2:#d98fc4;
+  --pinkAcc:#f3c4d6;--pinkAcc2:#c0668f;
 }
 [data-dark][data-babies="girls"],[data-dark][data-babies="mixed"]{
-  --pinkAcc:#a8577f;--pinkAcc2:#9a4a8f;
+  --pinkAcc:#a8577f;--pinkAcc2:#d99ab2;
+}
+[data-babies="boys"]{
+  --track:var(--blue);--track2:var(--bd);
 }
 [data-babies="girls"]{
   --track:var(--pinkAcc);--track2:var(--pinkAcc2);
@@ -88,20 +90,20 @@
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%;overflow-x:hidden;background:var(--bg)}
 body{
-  font-family:'DM Sans',sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;
+  font-family:'Nunito Sans',system-ui,-apple-system,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;
   background:
-    radial-gradient(ellipse at 20% 5%,rgba(244,200,168,.4),transparent 55%),
-    radial-gradient(ellipse at 80% 85%,rgba(185,200,214,.35),transparent 55%),
+    radial-gradient(900px 500px at 85% -5%,#efe6f2,transparent 60%),
+    radial-gradient(700px 420px at -10% 30%,#f9e8ee,transparent 55%),
     var(--bg);
   transition:background .4s ease,color .3s ease;
 }
 [data-dark] body,body[data-dark-body]{
   background:
-    radial-gradient(ellipse at 20% 5%,rgba(80,50,20,.35),transparent 55%),
-    radial-gradient(ellipse at 80% 85%,rgba(30,50,70,.3),transparent 55%),
+    radial-gradient(900px 500px at 85% -5%,#241a33,transparent 60%),
+    radial-gradient(700px 420px at -10% 30%,#2b1d33,transparent 55%),
     var(--bg);
 }
-.serif{font-family:'Fraunces',serif;font-weight:500}
+.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500}
 
 /* ── Grain overlay ── */
 body::after{
@@ -123,7 +125,7 @@ body::after{
 
 /* ── Header ── */
 .hdr{display:flex;align-items:center;justify-content:space-between;padding:16px 20px 10px}
-.brand{font-family:'Fraunces',serif;font-size:24px;letter-spacing:-.01em;transition:color .3s}
+.brand{font-family:'Cormorant Garamond',Georgia,serif;font-size:29px;font-weight:600;letter-spacing:-.01em;transition:color .3s}
 .brand span{color:var(--pd)}
 .hdr-actions{display:flex;gap:8px}
 .dark-btn{
@@ -140,7 +142,7 @@ body::after{
 /* ── Onboarding ── */
 .onb-overlay{
   position:fixed;inset:0;z-index:3000;
-  background:rgba(58,46,42,.5);backdrop-filter:blur(2px);
+  background:rgba(61,44,78,.5);backdrop-filter:blur(2px);
   display:flex;align-items:center;justify-content:center;
   opacity:0;pointer-events:none;transition:opacity .25s;padding:20px;
 }
@@ -171,7 +173,7 @@ body::after{
 .onb-next{
   flex:1;padding:14px;border-radius:var(--pill);border:none;
   font-family:inherit;font-size:14px;font-weight:700;
-  background:var(--ink);color:var(--cream);box-shadow:var(--cs);cursor:pointer;
+  background:var(--btn-grad);color:var(--btn-ink);box-shadow:var(--cs);cursor:pointer;
   transition:transform .18s cubic-bezier(.22,.68,0,1.4);
 }
 .onb-next:active{transform:scale(.96)}
@@ -217,17 +219,17 @@ body::after{
 }
 .card.feat{
   background:linear-gradient(160deg,var(--cream) 0%,var(--cream2) 60%,var(--peach) 150%);
-  box-shadow:8px 12px 32px rgba(168,134,100,.2),0 0 0 1px rgba(255,250,240,.4) inset;
+  box-shadow:8px 12px 32px rgba(91,58,125,.2),0 0 0 1px rgba(255,255,255,.4) inset;
   transition:background .3s,box-shadow .3s;
 }
 [data-dark] .card.feat{
-  box-shadow:8px 12px 32px rgba(0,0,0,.4),0 0 0 1px rgba(255,200,150,.06) inset;
+  box-shadow:8px 12px 32px rgba(0,0,0,.4),0 0 0 1px rgba(201,168,232,.06) inset;
 }
 .lbl{font-size:10px;color:var(--ink3);letter-spacing:.18em;text-transform:uppercase;font-weight:700;margin-bottom:6px;transition:color .3s}
 /* Cor explícita (não só herdada): botões não herdam a cor do texto dos
    ancestrais por padrão, então dentro do cabeçalho comprimido (um <button>)
    o navegador aplicava sua cor nativa de botão em vez do tom da paleta. */
-.card-title{font-family:'Fraunces',serif;font-size:24px;font-weight:500;letter-spacing:-.02em;line-height:1.1;margin-bottom:18px;color:var(--ink);transition:color .3s}
+.card-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:27px;font-weight:600;letter-spacing:-.02em;line-height:1.1;margin-bottom:18px;color:var(--ink);transition:color .3s}
 #exmUsgTitle{font-size:27px;font-weight:700}
 
 /* ── Bloqueio Premium ──
@@ -241,19 +243,19 @@ body::after{
 .premium-locked > *:not(.premium-overlay){filter:blur(5px);pointer-events:none;user-select:none;opacity:.6}
 .premium-overlay{
   position:absolute;inset:0;z-index:5;display:flex;align-items:center;justify-content:center;
-  background:rgba(248,237,217,.4);cursor:pointer;border-radius:inherit;padding:10px;
+  background:rgba(255,253,249,.4);cursor:pointer;border-radius:inherit;padding:10px;
 }
-[data-dark] .premium-overlay{background:rgba(30,24,18,.45)}
+[data-dark] .premium-overlay{background:rgba(29,22,38,.45)}
 .premium-overlay-inner{
   display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;
   padding:14px 18px;background:var(--surfs);border-radius:var(--r);box-shadow:var(--cs);max-width:220px;
 }
 .premium-lock-ico{font-size:20px}
-.premium-overlay-title{font-family:'Fraunces',serif;font-size:15px;color:var(--ink);font-weight:500}
+.premium-overlay-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:15px;color:var(--ink);font-weight:500}
 .premium-overlay-sub{font-size:11px;color:var(--ink2);line-height:1.4}
 .premium-overlay-btn{
-  margin-top:4px;border:none;border-radius:var(--pill);background:var(--pd2);color:#fff;
-  font-family:'DM Sans',sans-serif;font-weight:700;font-size:12px;padding:8px 16px;cursor:pointer;box-shadow:var(--cs);
+  margin-top:4px;border:none;border-radius:var(--pill);background:var(--btn-grad);color:var(--btn-ink);
+  font-family:'Nunito Sans',system-ui,sans-serif;font-weight:700;font-size:12px;padding:8px 16px;cursor:pointer;box-shadow:var(--cs);
 }
 .premium-accordion-locked .mon-head-sub{opacity:.75}
 .premium-refresh-btn{text-align:center;margin-top:10px;font-size:12.5px;color:var(--ink2);text-decoration:underline;cursor:pointer}
@@ -263,7 +265,7 @@ body::after{
   display:none;align-items:center;justify-content:space-between;gap:10px;
   background:linear-gradient(120deg,var(--peach) 0%,var(--rose) 100%);
   color:var(--ink);border-radius:16px;padding:11px 14px;margin:0 16px 4px;
-  font-family:'DM Sans',sans-serif;font-size:12.5px;font-weight:600;
+  font-family:'Nunito Sans',system-ui,sans-serif;font-size:12.5px;font-weight:600;
   box-shadow:var(--cs);cursor:pointer;
 }
 .trial-banner.show{display:flex}
@@ -276,7 +278,7 @@ body::after{
   display:none;align-items:center;justify-content:space-between;gap:10px;
   background:var(--surfs);border:1.5px solid var(--pd);
   color:var(--ink);border-radius:16px;padding:11px 14px;margin:0 16px 4px;
-  font-family:'DM Sans',sans-serif;font-size:12.5px;font-weight:600;
+  font-family:'Nunito Sans',system-ui,sans-serif;font-size:12.5px;font-weight:600;
   box-shadow:var(--cs);
 }
 .install-banner.show{display:flex}
@@ -318,7 +320,7 @@ body::after{
 }
 .ctab .ico{font-size:17px;transition:transform .2s}
 .ctab:hover .ico{transform:scale(1.15)}
-.ctab.on{background:var(--ink);color:var(--cream);box-shadow:var(--cs)}
+.ctab.on{background:var(--btn-grad);color:var(--btn-ink);box-shadow:var(--cs)}
 .ctab:active{transform:scale(.95)}
 
 /* ── Sex tabs (Perfil) ── */
@@ -336,10 +338,10 @@ body::after{
 }
 .stab .ico{font-size:18px;transition:transform .2s}
 .stab:hover .ico{transform:scale(1.15)}
-.stab.on{background:var(--ink);color:var(--cream);box-shadow:var(--cs)}
+.stab.on{background:var(--btn-grad);color:var(--btn-ink);box-shadow:var(--cs)}
 .stab:active{transform:scale(.95)}
-.card.feat .sex-tabs{background:rgba(224,208,180,.5)}
-[data-dark] .card.feat .sex-tabs{background:rgba(40,30,16,.5)}
+.card.feat .sex-tabs{background:rgba(231,220,243,.5)}
+[data-dark] .card.feat .sex-tabs{background:rgba(36,26,51,.5)}
 
 /* ── Fields ── */
 .field{margin-bottom:14px}
@@ -353,25 +355,25 @@ body::after{
 }
 .inp:focus{
   background:var(--surfs);
-  box-shadow:var(--ci),0 0 0 3px rgba(217,149,112,.3);
+  box-shadow:var(--ci),0 0 0 3px rgba(168,120,200,.3);
   transform:scale(1.005);
 }
 .inp::placeholder{color:var(--ink3);font-size:15px}
 /* inputs inside feat card get slightly richer inset */
-.card.feat .inp{background:rgba(240,224,196,.55);box-shadow:inset 3px 3px 8px rgba(168,134,100,.18),inset -3px -3px 8px rgba(255,250,240,.65)}
-.card.feat .inp:focus{background:rgba(253,245,234,.8);box-shadow:inset 3px 3px 8px rgba(168,134,100,.18),inset -3px -3px 8px rgba(255,250,240,.65),0 0 0 3px rgba(217,149,112,.3)}
-.card.feat .helper{background:rgba(240,224,196,.5);box-shadow:inset 2px 2px 6px rgba(168,134,100,.14),inset -2px -2px 6px rgba(255,250,240,.5)}
-.card.feat .calc-tabs{background:rgba(224,208,180,.5)}
-.card.feat .di-row{background:rgba(240,224,196,.5)}
-.card.feat .di-gap{background:rgba(248,237,217,.7)}
-.card.feat .add-di{background:rgba(240,224,196,.5)}
-.card.feat .add-di:hover{background:rgba(253,245,234,.75)}
-[data-dark] .card.feat .inp{background:rgba(50,39,24,.6);box-shadow:inset 3px 3px 8px rgba(0,0,0,.25),inset -3px -3px 8px rgba(80,55,30,.1)}
-[data-dark] .card.feat .inp:focus{background:rgba(60,46,28,.75);box-shadow:inset 3px 3px 8px rgba(0,0,0,.25),inset -3px -3px 8px rgba(80,55,30,.1),0 0 0 3px rgba(176,106,64,.35)}
-[data-dark] .card.feat .helper{background:rgba(50,39,24,.5)}
-[data-dark] .card.feat .calc-tabs{background:rgba(40,30,16,.5)}
-[data-dark] .card.feat .di-row{background:rgba(50,39,24,.5)}
-[data-dark] .card.feat .add-di{background:rgba(50,39,24,.5)}
+.card.feat .inp{background:rgba(243,236,247,.55);box-shadow:inset 3px 3px 8px rgba(91,58,125,.18),inset -3px -3px 8px rgba(255,255,255,.65)}
+.card.feat .inp:focus{background:rgba(255,253,249,.8);box-shadow:inset 3px 3px 8px rgba(91,58,125,.18),inset -3px -3px 8px rgba(255,255,255,.65),0 0 0 3px rgba(168,120,200,.3)}
+.card.feat .helper{background:rgba(243,236,247,.5);box-shadow:inset 2px 2px 6px rgba(91,58,125,.14),inset -2px -2px 6px rgba(255,255,255,.5)}
+.card.feat .calc-tabs{background:rgba(231,220,243,.5)}
+.card.feat .di-row{background:rgba(243,236,247,.5)}
+.card.feat .di-gap{background:rgba(255,253,249,.7)}
+.card.feat .add-di{background:rgba(243,236,247,.5)}
+.card.feat .add-di:hover{background:rgba(255,253,249,.75)}
+[data-dark] .card.feat .inp{background:rgba(51,39,71,.6);box-shadow:inset 3px 3px 8px rgba(0,0,0,.25),inset -3px -3px 8px rgba(201,168,232,.1)}
+[data-dark] .card.feat .inp:focus{background:rgba(61,47,82,.75);box-shadow:inset 3px 3px 8px rgba(0,0,0,.25),inset -3px -3px 8px rgba(201,168,232,.1),0 0 0 3px rgba(168,87,127,.35)}
+[data-dark] .card.feat .helper{background:rgba(51,39,71,.5)}
+[data-dark] .card.feat .calc-tabs{background:rgba(36,26,51,.5)}
+[data-dark] .card.feat .di-row{background:rgba(51,39,71,.5)}
+[data-dark] .card.feat .add-di{background:rgba(51,39,71,.5)}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .helper{
   background:var(--surf2);border-radius:14px;padding:12px 14px;
@@ -385,20 +387,20 @@ body::after{
 .btn-calc{
   width:100%;padding:18px;border-radius:var(--pill);border:none;
   font-family:inherit;font-size:16px;font-weight:700;
-  background:var(--ink);color:var(--cream);
+  background:var(--btn-grad);color:var(--btn-ink);
   box-shadow:var(--cs);cursor:pointer;
   transition:transform .18s cubic-bezier(.22,.68,0,1.4),opacity .18s,box-shadow .18s;
   margin-top:6px;display:flex;align-items:center;justify-content:center;gap:8px;
   letter-spacing:.01em;
 }
-.btn-calc:hover{transform:scale(1.02);box-shadow:6px 9px 20px rgba(168,134,100,.3)}
+.btn-calc:hover{transform:scale(1.02);box-shadow:6px 9px 20px rgba(91,58,125,.3)}
 .btn-calc:active{transform:scale(.96)}
 
 /* ── Conta (login/sincronização) ── */
 .acct-info-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
 .acct-info-box{
-  background:rgba(255,250,240,.55);border-radius:16px;padding:14px 12px;text-align:center;
-  box-shadow:inset 2px 2px 6px rgba(168,134,100,.14),inset -2px -2px 6px rgba(255,250,240,.5);
+  background:rgba(255,255,255,.55);border-radius:16px;padding:14px 12px;text-align:center;
+  box-shadow:inset 2px 2px 6px rgba(91,58,125,.14),inset -2px -2px 6px rgba(255,255,255,.5);
 }
 [data-dark] .acct-info-box{background:rgba(0,0,0,.18);box-shadow:none}
 .acct-info-box .rhs-lbl{margin-bottom:4px}
@@ -421,15 +423,15 @@ body::after{
 .ring-svg{position:absolute;inset:0;transform:rotate(-90deg)}
 .ring-center{
   position:absolute;inset:16px;border-radius:50%;
-  background:radial-gradient(circle at 35% 30%,#fffbf2,var(--cream) 60%,var(--cream2));
-  box-shadow:var(--cs),inset 2px 3px 5px rgba(255,250,240,.6);
+  background:radial-gradient(circle at 35% 30%,#fffdf9,var(--cream) 60%,var(--cream2));
+  box-shadow:var(--cs),inset 2px 3px 5px rgba(255,255,255,.6);
   display:grid;place-items:center;text-align:center;
   transition:background .3s;
 }
 [data-dark] .ring-center{
   background:radial-gradient(circle at 35% 30%,#302419,var(--cream) 70%);
 }
-.ig-big{font-family:'Fraunces',serif;font-size:48px;line-height:1;letter-spacing:-.03em}
+.ig-big{font-family:'Cormorant Garamond',Georgia,serif;font-size:48px;line-height:1;letter-spacing:-.03em}
 .ig-big em{color:var(--track2);font-style:italic}
 .ig-unit{font-size:9px;color:var(--ink3);text-transform:uppercase;letter-spacing:.18em;margin-top:4px;font-weight:700}
 
@@ -445,9 +447,9 @@ body::after{
   box-shadow:var(--cs);text-align:center;
   transition:var(--trans);
 }
-.stat:hover{transform:translateY(-2px);box-shadow:6px 8px 18px rgba(168,134,100,.22)}
+.stat:hover{transform:translateY(-2px);box-shadow:6px 8px 18px rgba(91,58,125,.22)}
 .stat .lbl{margin-bottom:4px;text-align:center}
-.stat .val{font-family:'Fraunces',serif;font-size:20px;font-weight:500;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.stat .val{font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;font-weight:500;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
 
 /* Baby card */
 .baby-card{
@@ -471,9 +473,9 @@ body::after{
   animation:floatOrb 3.5s ease-in-out infinite;
 }
 .baby-orb-img{width:82%;height:82%;object-fit:contain;filter:drop-shadow(4px 10px 12px rgba(40,55,70,.3))}
-.femur-calc{margin-top:14px;background:rgba(255,250,240,.5);border-radius:12px;padding:12px 14px}
-[data-dark] .femur-calc{background:rgba(30,20,10,.35)}
-.femur-title{font-family:'Fraunces',serif;font-size:16px;font-weight:500;color:var(--ink)}
+.femur-calc{margin-top:14px;background:rgba(255,255,255,.5);border-radius:12px;padding:12px 14px}
+[data-dark] .femur-calc{background:rgba(30,18,45,.35)}
+.femur-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:16px;font-weight:500;color:var(--ink)}
 .femur-sub{font-size:12.5px;color:var(--ink2);margin-top:2px}
 .femur-row{display:flex;align-items:center;gap:8px;margin-top:10px}
 .femur-row .inp{padding:10px 12px;font-size:15px}
@@ -485,11 +487,11 @@ body::after{
   0%,100%{transform:translateY(0)}
   50%{transform:translateY(-5px)}
 }
-.baby-avg{background:rgba(255,250,240,.6);backdrop-filter:blur(8px);border-radius:14px;padding:14px;text-align:center;margin-top:14px}
-[data-dark] .baby-avg{background:rgba(30,20,10,.4)}
-.baby-avg .val{font-family:'Fraunces',serif;font-size:17px;font-weight:500;color:var(--ink)}
-.baby-dev{font-size:13px;color:var(--ink2);line-height:1.6;margin-top:12px;background:rgba(255,250,240,.5);border-radius:12px;padding:12px 14px}
-[data-dark] .baby-dev{background:rgba(30,20,10,.35)}
+.baby-avg{background:rgba(255,255,255,.6);backdrop-filter:blur(8px);border-radius:14px;padding:14px;text-align:center;margin-top:14px}
+[data-dark] .baby-avg{background:rgba(30,18,45,.4)}
+.baby-avg .val{font-family:'Cormorant Garamond',Georgia,serif;font-size:17px;font-weight:500;color:var(--ink)}
+.baby-dev{font-size:13px;color:var(--ink2);line-height:1.6;margin-top:12px;background:rgba(255,255,255,.5);border-radius:12px;padding:12px 14px}
+[data-dark] .baby-dev{background:rgba(30,18,45,.35)}
 .baby-name-em{color:var(--pd2);font-weight:800}
 
 /* ── Percentil de peso fetal (PFE) — um "termômetro" por bebê, do P1 ao P99,
@@ -503,9 +505,9 @@ body::after{
 .pfe-badge{
   display:inline-flex;align-items:baseline;gap:5px;padding:11px 22px;border-radius:var(--pill);
   background:linear-gradient(135deg,var(--ink),var(--ink2));color:var(--surfs);
-  font-family:'DM Sans',sans-serif;font-weight:700;font-size:14.5px;box-shadow:var(--cs);
+  font-family:'Nunito Sans',system-ui,sans-serif;font-weight:700;font-size:14.5px;box-shadow:var(--cs);
 }
-.pfe-badge-num{font-family:'Fraunces',serif;font-size:22px;font-weight:600}
+.pfe-badge-num{font-family:'Cormorant Garamond',Georgia,serif;font-size:22px;font-weight:600}
 .pfe-track{
   position:relative;height:10px;border-radius:5px;margin:18px 4px 0;box-shadow:var(--ci);
   background:linear-gradient(90deg,
@@ -540,16 +542,16 @@ body::after{
 .baby-diptych.twins .baby-orb-wrap{margin:8px 0}
 .baby-diptych.twins .baby-orb{width:96px;height:96px}
 .baby-spine{display:none;flex-direction:column;align-items:center;width:28px;flex-shrink:0;padding-top:6px}
-.baby-spine-line{flex:1;width:1.5px;background:rgba(255,250,240,.45);margin-top:8px}
+.baby-spine-line{flex:1;width:1.5px;background:rgba(255,255,255,.45);margin-top:8px}
 [data-dark] .baby-spine-line{background:rgba(0,0,0,.25)}
-.baby-spine-mark{width:24px;height:24px;border-radius:50%;background:rgba(255,250,240,.7);box-shadow:var(--cs);display:grid;place-items:center;font-size:11px;flex-shrink:0}
-[data-dark] .baby-spine-mark{background:rgba(30,20,10,.5)}
+.baby-spine-mark{width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.7);box-shadow:var(--cs);display:grid;place-items:center;font-size:11px;flex-shrink:0}
+[data-dark] .baby-spine-mark{background:rgba(30,18,45,.5)}
 .baby-mono{
   display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;
-  font-family:'Fraunces',serif;font-size:11px;font-weight:600;background:rgba(255,250,240,.65);
+  font-family:'Cormorant Garamond',Georgia,serif;font-size:11px;font-weight:600;background:rgba(255,255,255,.65);
   color:var(--ink);box-shadow:var(--cs);margin-bottom:4px;
 }
-[data-dark] .baby-mono{background:rgba(30,20,10,.45)}
+[data-dark] .baby-mono{background:rgba(30,18,45,.45)}
 .baby-half-lbl{font-size:11px;color:var(--ink2);text-align:center;margin-top:2px;font-weight:600}
 /* Tinge cada metade conforme o sexo daquele bebê — independente do tema
    global do app, que em gestação gemelar não reflete um sexo só. */
@@ -558,10 +560,10 @@ body::after{
 .baby-diptych.twins .baby-half{padding:10px 8px;margin:-10px 0 -10px -8px}
 .baby-diptych.twins .baby-half-a{margin-left:-8px}
 .baby-diptych.twins .baby-half-b{margin-right:-8px}
-.baby-half.sex-menino{background:rgba(185,200,214,.28)}
+.baby-half.sex-menino{background:rgba(201,179,224,.28)}
 [data-dark] .baby-half.sex-menino{background:rgba(61,85,104,.28)}
-.baby-half.sex-menina{background:rgba(244,200,168,.28)}
-[data-dark] .baby-half.sex-menina{background:rgba(200,132,90,.22)}
+.baby-half.sex-menina{background:rgba(246,207,220,.28)}
+[data-dark] .baby-half.sex-menina{background:rgba(168,87,127,.22)}
 .baby-half .sex-tabs{margin-bottom:0;padding:3px;gap:3px}
 .baby-half .stab{padding:7px 2px;font-size:10.5px;gap:2px}
 .baby-half .stab .ico{font-size:13px}
@@ -571,12 +573,12 @@ body::after{
 .baby-half .femur-row .inp{padding:8px 9px;font-size:13px}
 .baby-half .femur-result{font-size:11.5px;padding:8px 10px}
 .baby-discordance{
-  margin-top:14px;background:rgba(255,250,240,.6);border-radius:14px;padding:12px 14px;
-  box-shadow:inset 2px 2px 6px rgba(168,134,100,.14),inset -2px -2px 6px rgba(255,250,240,.5);
+  margin-top:14px;background:rgba(255,255,255,.6);border-radius:14px;padding:12px 14px;
+  box-shadow:inset 2px 2px 6px rgba(91,58,125,.14),inset -2px -2px 6px rgba(255,255,255,.5);
 }
-[data-dark] .baby-discordance{background:rgba(30,20,10,.4)}
+[data-dark] .baby-discordance{background:rgba(30,18,45,.4)}
 .baby-discordance-top{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:4px}
-.baby-discordance-val{font-family:'Fraunces',serif;font-size:18px;color:var(--ink)}
+.baby-discordance-val{font-family:'Cormorant Garamond',Georgia,serif;font-size:18px;color:var(--ink)}
 .baby-discordance-pill{font-size:10px;font-weight:700;padding:3px 10px;border-radius:var(--pill);white-space:nowrap}
 .baby-discordance-pill.ok{background:var(--good-bg);color:var(--good)}
 .baby-discordance-pill.warn{background:var(--alert-bg);color:var(--alert)}
@@ -589,23 +591,23 @@ body::after{
   border-radius:16px;padding:13px 15px;background:var(--surf2);box-shadow:var(--ci);
   border:1.5px solid transparent;cursor:pointer;transition:var(--trans);
 }
-.card.feat .chor-card{background:rgba(240,224,196,.55)}
-[data-dark] .card.feat .chor-card{background:rgba(50,39,24,.55)}
+.card.feat .chor-card{background:rgba(243,236,247,.55)}
+[data-dark] .card.feat .chor-card{background:rgba(51,39,71,.55)}
 .chor-card.on{border-color:var(--pd);box-shadow:var(--cs),0 0 0 1px var(--pd) inset;background:var(--surfs)}
-.card.feat .chor-card.on{background:rgba(253,245,234,.85)}
+.card.feat .chor-card.on{background:rgba(255,253,249,.85)}
 /* No tema escuro, o card selecionado mantém esse fundo claro fixo (de
    propósito, pra destacar a seleção) — por isso o título precisa virar
    marrom aqui, senão fica claro sobre claro. */
 [data-dark] .card.feat .chor-card.on .chor-name{color:var(--pd2)}
 .chor-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px}
-.chor-name{font-family:'Fraunces',serif;font-size:15px;color:var(--ink)}
+.chor-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:15px;color:var(--ink)}
 .chor-check{width:19px;height:19px;border-radius:50%;border:1.5px solid var(--ink3);flex-shrink:0;display:grid;place-items:center;transition:var(--trans)}
 .chor-card.on .chor-check{background:var(--pd);border-color:var(--pd)}
 .chor-card.on .chor-check::after{content:'✓';font-size:10px;color:#fff;font-weight:700}
 .chor-desc{font-size:12px;color:var(--ink2);line-height:1.5;margin-bottom:8px}
 .chor-tag{display:inline-block;font-size:10px;font-weight:700;padding:3px 10px;border-radius:var(--pill)}
 .chor-tag.ok{background:var(--good-bg);color:var(--good)}
-.chor-tag.warn{background:linear-gradient(135deg,#fde3d0,var(--peach) 90%);color:var(--pd2)}
+.chor-tag.warn{background:linear-gradient(135deg,#f9e8ee,var(--peach) 90%);color:var(--pd2)}
 .chor-tag.risk{background:var(--alert-bg);color:var(--alert)}
 
 /* ── Badge dos dois bebês no topo do resultado ── */
@@ -613,14 +615,14 @@ body::after{
 .duo-badges.hidden{display:none}
 .duo-badge{
   display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--ink);
-  background:rgba(255,250,240,.6);padding:6px 13px;border-radius:var(--pill);box-shadow:var(--cs);
+  background:rgba(255,255,255,.6);padding:6px 13px;border-radius:var(--pill);box-shadow:var(--cs);
 }
-[data-dark] .duo-badge{background:rgba(30,20,10,.4)}
+[data-dark] .duo-badge{background:rgba(30,18,45,.4)}
 
 /* ── Vigilância por corionicidade (Exames) ── */
 .surv-pill{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:700;padding:8px 14px;border-radius:var(--pill);margin-top:10px}
 .surv-pill.ok{background:var(--good-bg);color:var(--good)}
-.surv-pill.warn{background:linear-gradient(135deg,#fde3d0,var(--peach) 90%);color:var(--pd2)}
+.surv-pill.warn{background:linear-gradient(135deg,#f9e8ee,var(--peach) 90%);color:var(--pd2)}
 .surv-pill.risk{background:var(--alert-bg);color:var(--alert)}
 
 /* Timeline */
@@ -633,15 +635,15 @@ body::after{
 .tl-weeks,.tl-months{position:absolute;left:0;top:0;right:0;height:0}
 .wtick{position:absolute;top:18px;width:2px;height:11px;background:var(--surf2);transform:translateX(-1px);transition:var(--trans)}
 .wtick.past{background:var(--track2);opacity:.5}
-.wtick .wnum{position:absolute;bottom:15px;left:0;transform:translateX(-50%);font-family:'Fraunces',serif;font-size:10px;color:var(--ink3);font-weight:600;white-space:nowrap}
+.wtick .wnum{position:absolute;bottom:15px;left:0;transform:translateX(-50%);font-family:'Cormorant Garamond',Georgia,serif;font-size:10px;color:var(--ink3);font-weight:600;white-space:nowrap}
 .wtick.cur .wnum{color:var(--track2);font-weight:800;font-size:12px}
 .tl-months{top:35px}
 .mlabel{position:absolute;top:0;transform:translateX(-50%);font-size:14px;color:var(--ink3);font-weight:700;white-space:nowrap}
 .mlabel.cur{color:var(--track2);font-weight:800;font-size:15px}
 .tl-dot{
   position:absolute;top:24px;width:16px;height:16px;border-radius:50%;
-  background:radial-gradient(circle at 35% 30%,#fff7e6,var(--cream));
-  box-shadow:3px 5px 10px rgba(168,134,100,.35),inset 2px 3px 4px rgba(255,250,240,.5);
+  background:radial-gradient(circle at 35% 30%,#fbf4fa,var(--cream));
+  box-shadow:3px 5px 10px rgba(91,58,125,.35),inset 2px 3px 4px rgba(255,255,255,.5);
   border:2px solid var(--track2);
   transform:translate(-50%,-50%);
   transition:left .9s cubic-bezier(.22,.68,0,1);
@@ -649,8 +651,8 @@ body::after{
   z-index:2;
 }
 @keyframes pulseCur{
-  0%,100%{box-shadow:3px 5px 10px rgba(168,134,100,.35),inset 2px 3px 4px rgba(255,250,240,.5)}
-  50%{box-shadow:3px 5px 18px rgba(217,149,112,.6),0 0 0 4px rgba(217,149,112,.15),inset 2px 3px 4px rgba(255,250,240,.5)}
+  0%,100%{box-shadow:3px 5px 10px rgba(91,58,125,.35),inset 2px 3px 4px rgba(255,255,255,.5)}
+  50%{box-shadow:3px 5px 18px rgba(168,120,200,.6),0 0 0 4px rgba(168,120,200,.15),inset 2px 3px 4px rgba(255,255,255,.5)}
 }
 
 /* Exames guide */
@@ -665,11 +667,11 @@ body::after{
 .exm-cta-arrow{font-size:18px;color:var(--pd2);flex-shrink:0}
 /* CTA de destaque dentro de cards "feat" (fundo em gradiente creme/pêssego) —
    o fundo padrão do .exm-cta (--surf2) quase não contrasta com esse gradiente. */
-.card.feat .exm-cta{background:linear-gradient(135deg,var(--pd),var(--pd2));box-shadow:4px 8px 20px rgba(192,122,82,.35),inset 0 1px 0 rgba(255,255,255,.25)}
-.card.feat .exm-cta:hover{background:linear-gradient(135deg,var(--pd2),var(--pd))}
+.card.feat .exm-cta{background:var(--btn-grad);box-shadow:var(--cs),inset 0 1px 0 rgba(255,255,255,.5)}
+.card.feat .exm-cta:hover{filter:brightness(.97)}
 .card.feat .exm-cta .exm-cta-txt,
-.card.feat .exm-cta .exm-cta-arrow{color:var(--cream)}
-.card.feat .exm-cta .exm-cta-sub{color:rgba(255,250,240,.85)}
+.card.feat .exm-cta .exm-cta-arrow{color:var(--btn-ink)}
+.card.feat .exm-cta .exm-cta-sub{color:var(--btn-ink);opacity:.85}
 
 .exm-list{display:flex;flex-direction:column;gap:10px}
 .exm-card{
@@ -678,18 +680,18 @@ body::after{
   border-radius:18px;padding:14px 16px;box-shadow:var(--cs);cursor:pointer;
   transition:var(--trans);
 }
-.exm-card:hover{transform:translateX(3px);box-shadow:6px 8px 18px rgba(168,134,100,.22)}
+.exm-card:hover{transform:translateX(3px);box-shadow:6px 8px 18px rgba(91,58,125,.22)}
 .exm-card:active{transform:scale(.98)}
 .exm-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:6px}
-.exm-name{font-family:'Fraunces',serif;font-size:16px;font-weight:500;color:var(--ink);line-height:1.3}
+.exm-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:18.5px;font-weight:600;color:var(--ink);line-height:1.3}
 .exm-chevron{font-size:16px;color:var(--ink3);flex-shrink:0;margin-top:2px}
 .exm-card-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
 .exm-chk{cursor:pointer}
 .exm-periodo{
   display:inline-flex;align-items:center;gap:5px;
-  background:linear-gradient(135deg,#fde3d0,var(--peach) 90%);color:var(--pd2);
+  background:linear-gradient(135deg,#f9e8ee,var(--peach) 90%);color:var(--pd2);
   font-size:11px;font-weight:700;padding:4px 11px;border-radius:var(--pill);
-  margin-bottom:8px;box-shadow:1px 2px 5px rgba(217,149,112,.25);
+  margin-bottom:8px;box-shadow:1px 2px 5px rgba(168,120,200,.25);
 }
 .exm-desc{font-size:12.5px;color:var(--ink2);line-height:1.5}
 .exm-badge{
@@ -714,7 +716,7 @@ body::after{
 
 .exm-overlay{
   position:fixed;inset:0;z-index:2000;
-  background:rgba(58,46,42,.45);backdrop-filter:blur(2px);
+  background:rgba(61,44,78,.45);backdrop-filter:blur(2px);
   display:flex;align-items:flex-end;justify-content:center;
   opacity:0;pointer-events:none;transition:opacity .25s;
 }
@@ -733,7 +735,7 @@ body::after{
   border:none;background:var(--surf2);color:var(--ink2);font-size:15px;cursor:pointer;
   display:grid;place-items:center;box-shadow:var(--cs);
 }
-.exm-sheet-name{font-family:'Fraunces',serif;font-size:22px;font-weight:500;color:var(--ink);margin-bottom:10px;padding-right:36px}
+.exm-sheet-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:22px;font-weight:500;color:var(--ink);margin-bottom:10px;padding-right:36px}
 .exm-sheet-desc{font-size:14px;color:var(--ink2);line-height:1.65;margin-bottom:14px}
 .exm-sheet-note{
   font-size:12.5px;color:var(--ink2);line-height:1.55;background:var(--surf2);
@@ -758,7 +760,7 @@ body::after{
   transform:translateY(12px);opacity:0;transition:transform .3s cubic-bezier(.22,.68,0,1.2),opacity .25s;
 }
 .consent-bar.show{transform:translateY(0);opacity:1}
-.consent-bar h2{font-family:'Fraunces',serif;font-size:19px;font-weight:500;margin-bottom:8px}
+.consent-bar h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:19px;font-weight:500;margin-bottom:8px}
 .consent-bar p{font-size:13px;line-height:1.55;color:var(--ink2);margin-bottom:10px}
 .consent-bar label{display:flex;align-items:flex-start;gap:8px;font-size:12.5px;color:var(--ink2);cursor:pointer;margin:12px 0;line-height:1.4}
 .consent-bar input[type=checkbox]{margin-top:2px;cursor:pointer;flex-shrink:0}
@@ -790,16 +792,16 @@ body::after{
   --rp-texto:#3B2A2A;--rp-texto2:#6B5A5A;--rp-texto3:#9B8C8C;--rp-papel:#FFFDFB;--rp-linha:#E3D9DE;
   --rp-alerta:#A8425F;
 }
-.resumo-page{background:var(--rp-papel);border-radius:var(--r);overflow:hidden;box-shadow:var(--cs);color:var(--rp-texto);font-family:'DM Sans',sans-serif}
+.resumo-page{background:var(--rp-papel);border-radius:var(--r);overflow:hidden;box-shadow:var(--cs);color:var(--rp-texto);font-family:'Nunito Sans',system-ui,sans-serif}
 .resumo-mast{background:var(--rp-roxo);padding:18px 20px 16px;display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:2px solid var(--rp-dourado)}
 .resumo-mast-brand{display:flex;align-items:center;gap:12px;min-width:0}
 .resumo-mono{flex:none;width:38px;height:38px;border:1px solid var(--rp-dourado);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Comfortaa',sans-serif;font-size:12.5px;font-weight:600;color:var(--rp-dourado-claro);letter-spacing:.02em}
-.resumo-brand{font-family:'Comfortaa',sans-serif;font-size:15px;font-weight:600;color:#FAF7F5;line-height:1.2}
+.resumo-brand{font-family:'Comfortaa',sans-serif;font-size:15px;font-weight:600;color:#fffdf9;line-height:1.2}
 .resumo-brand span{color:var(--rp-dourado-claro)}
 .resumo-mast-sub{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--rp-lavanda);margin-top:3px}
 .resumo-mast-right{text-align:right;flex:none}
 .resumo-mast-kicker{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--rp-dourado-claro)}
-.resumo-mast-doc{font-family:'Comfortaa',sans-serif;font-size:11.5px;color:#FAF7F5;margin-top:3px}
+.resumo-mast-doc{font-family:'Comfortaa',sans-serif;font-size:11.5px;color:#fffdf9;margin-top:3px}
 
 .resumo-body{padding:18px 20px 4px;display:flex;flex-direction:column;gap:16px}
 .resumo-eyebrow{font-size:9.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--rp-lilas)}
@@ -813,7 +815,7 @@ body::after{
 .resumo-ig-val small{font-size:13px}
 
 .resumo-status{background:var(--rp-lavanda-bg);border-radius:12px;padding:12px 15px;display:flex;align-items:center;gap:13px}
-.resumo-status-ic{width:26px;height:26px;flex:none;border-radius:50%;background:var(--rp-lilas);color:#FAF7F5;display:flex;align-items:center;justify-content:center;font-size:13px}
+.resumo-status-ic{width:26px;height:26px;flex:none;border-radius:50%;background:var(--rp-lilas);color:#fffdf9;display:flex;align-items:center;justify-content:center;font-size:13px}
 .resumo-status-body{flex:1;min-width:0}
 .resumo-status-t{font-family:'Comfortaa',sans-serif;font-size:13.5px;font-weight:600;color:var(--rp-roxo)}
 .resumo-status-s{font-size:11px;color:var(--rp-texto2);margin-top:3px;line-height:1.4}
@@ -899,9 +901,9 @@ body::after{
 
 /* Contador de movimentos fetais / monitor de contrações */
 .kick-count-wrap{display:flex;flex-direction:column;align-items:center;gap:6px;margin:14px 0 22px}
-.kick-count-num{font-family:'Fraunces',serif;font-size:52px;font-weight:500;color:var(--pd2);line-height:1}
+.kick-count-num{font-family:'Cormorant Garamond',Georgia,serif;font-size:52px;font-weight:500;color:var(--pd2);line-height:1}
 .kick-count-lbl{font-size:11px;color:var(--ink3);letter-spacing:.1em;text-transform:uppercase;font-weight:700;margin-top:2px}
-.kick-timer{font-family:'Fraunces',serif;font-size:20px;color:var(--ink);margin-top:14px;font-variant-numeric:tabular-nums}
+.kick-timer{font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;color:var(--ink);margin-top:14px;font-variant-numeric:tabular-nums}
 .kick-tap-btn{
   width:100%;border:none;border-radius:18px;padding:18px;cursor:pointer;font-family:inherit;
   background:linear-gradient(135deg,var(--peach),var(--pd));color:#fff;
@@ -920,41 +922,41 @@ body::after{
 .kick-history-w{color:var(--ink3);font-size:11px}
 .kick-history-pill{
   display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;color:var(--pd2);
-  background:linear-gradient(135deg,#fde3d0,var(--peach) 90%);padding:3px 10px;border-radius:var(--pill);
-  box-shadow:1px 2px 5px rgba(217,149,112,.25);white-space:nowrap;
+  background:linear-gradient(135deg,#f9e8ee,var(--peach) 90%);padding:3px 10px;border-radius:var(--pill);
+  box-shadow:1px 2px 5px rgba(168,120,200,.25);white-space:nowrap;
 }
 .kick-avg-tile{
   background:var(--surf);border-radius:14px;padding:14px 16px;box-shadow:var(--cs);
   display:flex;align-items:center;justify-content:space-between;gap:14px;
 }
-.kick-avg-tile .val{font-family:'Fraunces',serif;font-size:26px;font-weight:500;color:var(--pd2);
+.kick-avg-tile .val{font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;font-weight:500;color:var(--pd2);
   line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
 .kick-avg-tile .txt{font-size:12px;color:var(--ink2);line-height:1.4}
 .kick-chart{display:flex;align-items:flex-end;gap:5px;height:56px;margin-top:12px;padding:0 2px}
 .kick-bar-col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
 .kick-bar{width:100%;max-width:22px;border-radius:5px 5px 2px 2px;
   background:linear-gradient(180deg,var(--peach),var(--pd));min-height:6px;transition:var(--trans)}
-.kick-bar.is-last{background:linear-gradient(180deg,#fff2df,var(--pd2))}
+.kick-bar.is-last{background:linear-gradient(180deg,#f6eefa,var(--pd2))}
 
 /* Botão circular "orb" — ação principal dos monitores */
 .mv-ring-btn{
   width:148px;height:148px;border-radius:50%;border:none;cursor:pointer;
   margin:4px auto 0;display:flex;align-items:center;justify-content:center;
-  background:radial-gradient(circle at 32% 28%,#fff2df,var(--peach) 55%,var(--pd) 100%);
-  box-shadow:6px 12px 26px rgba(217,149,112,.4),inset 2px 3px 6px rgba(255,250,240,.55);
+  background:radial-gradient(circle at 32% 28%,#f6eefa,var(--peach) 55%,var(--pd) 100%);
+  box-shadow:6px 12px 26px rgba(168,120,200,.4),inset 2px 3px 6px rgba(255,255,255,.55);
   font-family:inherit;color:var(--ink);transition:var(--trans);animation:mvPulseGlow 2.6s ease-in-out infinite;
 }
 .mv-ring-btn:active{transform:scale(.94)}
 @keyframes mvPulseGlow{
-  0%,100%{box-shadow:6px 12px 26px rgba(217,149,112,.4),inset 2px 3px 6px rgba(255,250,240,.55)}
-  50%{box-shadow:6px 16px 38px rgba(217,149,112,.6),inset 2px 3px 6px rgba(255,250,240,.55)}
+  0%,100%{box-shadow:6px 12px 26px rgba(168,120,200,.4),inset 2px 3px 6px rgba(255,255,255,.55)}
+  50%{box-shadow:6px 16px 38px rgba(168,120,200,.6),inset 2px 3px 6px rgba(255,255,255,.55)}
 }
-.mv-ring-btn .mv-ico{font-size:34px;display:block;filter:drop-shadow(1px 3px 4px rgba(90,50,20,.25))}
+.mv-ring-btn .mv-ico{font-size:34px;display:block;filter:drop-shadow(1px 3px 4px rgba(61,44,78,.25))}
 .mv-ring-btn .mv-txt{display:block;font-size:12.5px;font-weight:700;margin-top:5px;letter-spacing:.02em}
 .mv-ring-btn.sm{width:96px;height:96px;animation:none}
 .mv-ring-btn.sm .mv-ico{font-size:22px}
 .mv-ring-btn.sm .mv-txt{font-size:10.5px;margin-top:2px}
-.mv-ring-btn.stop{background:radial-gradient(circle at 32% 28%,#fbe7e1,var(--rose) 55%,#e5b4a8 100%)}
+.mv-ring-btn.stop{background:radial-gradient(circle at 32% 28%,#fbeef3,var(--rose) 55%,#e8b7c8 100%)}
 .mv-cancel-btn{
   display:block;margin:14px auto 0;border:none;background:transparent;
   color:var(--ink3);font-family:inherit;font-size:12.5px;font-weight:600;
@@ -966,8 +968,8 @@ body::after{
 .mv-dots{display:flex;justify-content:center;gap:7px;flex-wrap:wrap;margin:18px auto 0;max-width:210px}
 .mv-dot{width:15px;height:15px;border-radius:50%;background:var(--surf2);box-shadow:var(--ci);transition:var(--trans)}
 .mv-dot.on{
-  background:radial-gradient(circle at 35% 30%,#fff7e6,var(--peach) 60%,var(--pd) 100%);
-  box-shadow:2px 3px 7px rgba(217,149,112,.45);animation:dotPop .35s cubic-bezier(.22,.68,0,1.4);
+  background:radial-gradient(circle at 35% 30%,#fbf4fa,var(--peach) 60%,var(--pd) 100%);
+  box-shadow:2px 3px 7px rgba(168,120,200,.45);animation:dotPop .35s cubic-bezier(.22,.68,0,1.4);
 }
 @keyframes dotPop{0%{transform:scale(.3)}60%{transform:scale(1.3)}100%{transform:scale(1)}}
 
@@ -975,23 +977,23 @@ body::after{
 .mv-breathe-wrap{position:relative;display:flex;align-items:center;justify-content:center;height:172px;margin:6px 0 6px}
 .mv-breathe{
   position:absolute;width:118px;height:118px;border-radius:50%;
-  background:radial-gradient(circle at 32% 28%,rgba(255,242,223,.95),rgba(217,149,112,.5) 75%);
-  box-shadow:0 0 0 1px rgba(255,250,240,.4) inset;
+  background:radial-gradient(circle at 32% 28%,rgba(255,242,223,.95),rgba(168,120,200,.5) 75%);
+  box-shadow:0 0 0 1px rgba(255,255,255,.4) inset;
   animation:mvBreathe 4s ease-in-out infinite;
 }
 .mv-breathe::before{
   content:'';position:absolute;inset:-16px;border-radius:50%;
-  border:1.5px solid rgba(217,149,112,.35);animation:mvBreatheRing 4s ease-in-out infinite;
+  border:1.5px solid rgba(168,120,200,.35);animation:mvBreatheRing 4s ease-in-out infinite;
 }
 @keyframes mvBreathe{0%,100%{transform:scale(.8);opacity:.7}50%{transform:scale(1.15);opacity:1}}
 @keyframes mvBreatheRing{0%,100%{transform:scale(.85);opacity:.15}50%{transform:scale(1.3);opacity:.5}}
-.mv-breathe-timer{position:relative;z-index:1;font-family:'Fraunces',serif;font-size:28px;font-weight:500;color:var(--ink);font-variant-numeric:tabular-nums}
+.mv-breathe-timer{position:relative;z-index:1;font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:500;color:var(--ink);font-variant-numeric:tabular-nums}
 .mv-breathe-lbl{text-align:center;font-size:11px;color:var(--ink3);letter-spacing:.1em;text-transform:uppercase;font-weight:700;margin-bottom:2px}
 
 /* Padrão calculado + checklist de sinais — monitor de contrações */
 .contr-pattern{
   border-radius:14px;padding:12px 14px;margin-bottom:14px;
-  background:linear-gradient(135deg,#fbe3d0,var(--peach) 120%);box-shadow:var(--cs);
+  background:linear-gradient(135deg,#f6d6e2,var(--peach) 120%);box-shadow:var(--cs);
 }
 .contr-pattern-lbl{
   font-size:9.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
@@ -1000,7 +1002,7 @@ body::after{
 .contr-pattern-lbl .dot{width:6px;height:6px;border-radius:50%;background:var(--pd2);animation:contrPulse 1.6s ease-in-out infinite}
 @keyframes contrPulse{0%,100%{opacity:1}50%{opacity:.35}}
 .contr-pattern-stats{display:flex;gap:18px;margin-bottom:4px}
-.contr-pattern-stat .v{font-family:'Fraunces',serif;font-size:19px;color:var(--ink);font-variant-numeric:tabular-nums}
+.contr-pattern-stat .v{font-family:'Cormorant Garamond',Georgia,serif;font-size:19px;color:var(--ink);font-variant-numeric:tabular-nums}
 .contr-pattern-stat .k{font-size:9.5px;color:var(--ink3);text-transform:uppercase;letter-spacing:.06em}
 .contr-pattern-foot{font-size:11px;color:var(--ink2);line-height:1.4;margin-top:4px}
 .contr-check-lbl{font-size:10px;color:var(--ink3);letter-spacing:.1em;text-transform:uppercase;font-weight:700;margin-bottom:8px}
@@ -1028,7 +1030,7 @@ body::after{
 .wt-stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
 .wt-stat{background:var(--surf);border-radius:16px;padding:14px 16px;box-shadow:var(--cs);text-align:center}
 .wt-stat .lbl{margin-bottom:4px}
-.wt-stat .val{font-family:'Fraunces',serif;font-size:22px;font-weight:500;letter-spacing:-.01em;color:var(--ink);font-variant-numeric:tabular-nums}
+.wt-stat .val{font-family:'Cormorant Garamond',Georgia,serif;font-size:22px;font-weight:500;letter-spacing:-.01em;color:var(--ink);font-variant-numeric:tabular-nums}
 .bmi-pill{
   display:inline-flex;align-items:center;font-size:11.5px;font-weight:700;
   padding:5px 13px;border-radius:var(--pill);margin-top:2px;white-space:nowrap;
@@ -1036,11 +1038,11 @@ body::after{
 .bmi-pill.tone-low{background:rgba(111,139,163,.14);color:var(--bd)}
 [data-dark] .bmi-pill.tone-low{background:rgba(111,139,163,.2);color:#9fc0d8}
 .bmi-pill.tone-normal{background:var(--good-bg);color:var(--good)}
-.bmi-pill.tone-over{background:linear-gradient(135deg,#fde3d0,var(--peach) 90%);color:var(--pd2)}
+.bmi-pill.tone-over{background:linear-gradient(135deg,#f9e8ee,var(--peach) 90%);color:var(--pd2)}
 .bmi-pill.tone-ob{background:var(--alert-bg);color:var(--alert)}
 .wg-summary{background:var(--surf);border-radius:16px;padding:14px 16px;box-shadow:var(--cs);margin-bottom:14px}
 .wg-summary-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:8px}
-.wg-summary-val{font-family:'Fraunces',serif;font-size:19px;color:var(--ink)}
+.wg-summary-val{font-family:'Cormorant Garamond',Georgia,serif;font-size:19px;color:var(--ink)}
 .wg-bar{height:10px;background:var(--surf2);border-radius:var(--pill);box-shadow:var(--ci);overflow:hidden;position:relative;margin-bottom:8px}
 .wg-bar-fill{height:100%;border-radius:var(--pill);transition:width .5s cubic-bezier(.22,.68,0,1)}
 /* Estado normal segue a cor do bebê (azul no menino, rosa na menina), igual ao
@@ -1068,29 +1070,29 @@ body::after{
 .f-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
 .fc{padding:16px;border-radius:16px;background:var(--surf);box-shadow:var(--cs);transition:var(--trans)}
 .fc:hover{transform:translateY(-2px)}
-.fc.peak{background:linear-gradient(135deg,#fde3d0,var(--peach) 80%);box-shadow:5px 7px 16px rgba(217,149,112,.3)}
+.fc.peak{background:linear-gradient(135deg,#f9e8ee,var(--peach) 80%);box-shadow:5px 7px 16px rgba(168,120,200,.3)}
 .fc .lbl{margin-bottom:5px}
 .fc.peak .lbl{color:var(--ink2)}
-.fc .val{font-family:'Fraunces',serif;font-size:16px;line-height:1.3}
+.fc .val{font-family:'Cormorant Garamond',Georgia,serif;font-size:16px;line-height:1.3}
 .fc .sub{font-size:11px;color:var(--ink2);margin-top:4px}
 
 /* ── Namorar card ── */
 .namorar-wrap{display:flex;flex-direction:column;gap:12px;margin-top:4px}
 .nam-hero{
-  background:linear-gradient(135deg,var(--rose) 0%,var(--peach) 60%,#fde3d0 100%);
+  background:linear-gradient(135deg,var(--rose) 0%,var(--peach) 60%,#f9e8ee 100%);
   border-radius:20px;padding:20px 18px;
-  box-shadow:5px 7px 16px rgba(217,149,112,.28);
+  box-shadow:5px 7px 16px rgba(168,120,200,.28);
   display:flex;align-items:center;gap:16px;
 }
 .nam-orb{
   width:56px;height:56px;border-radius:50%;flex-shrink:0;
-  background:radial-gradient(circle at 32% 28%,#fff0e8,var(--peach) 55%,var(--pd));
-  box-shadow:4px 6px 12px rgba(217,149,112,.4),inset 2px 3px 5px rgba(255,250,240,.5);
+  background:radial-gradient(circle at 32% 28%,#fbeef3,var(--peach) 55%,var(--pd));
+  box-shadow:4px 6px 12px rgba(168,120,200,.4),inset 2px 3px 5px rgba(255,255,255,.5);
   display:grid;place-items:center;font-size:26px;
   animation:floatOrb 3.2s ease-in-out infinite;
 }
 .nam-info{flex:1}
-.nam-dates{font-family:'Fraunces',serif;font-size:20px;font-weight:500;letter-spacing:-.01em;color:var(--ink);line-height:1.2;margin-bottom:4px}
+.nam-dates{font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;font-weight:500;letter-spacing:-.01em;color:var(--ink);line-height:1.2;margin-bottom:4px}
 .nam-sub{font-size:12px;color:var(--ink2);line-height:1.5}
 .nam-tips{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .nam-tip{
@@ -1104,11 +1106,11 @@ body::after{
 .nam-tip-txt strong{color:var(--ink);display:block;font-size:13px;margin-bottom:2px}
 .nam-ov-badge{
   display:flex;align-items:center;gap:10px;
-  background:linear-gradient(95deg,rgba(244,200,168,.4),rgba(253,227,208,.6));
+  background:linear-gradient(95deg,rgba(246,207,220,.4),rgba(253,227,208,.6));
   border-radius:14px;padding:12px 14px;
-  border:1px solid rgba(217,149,112,.2);
+  border:1px solid rgba(168,120,200,.2);
 }
-.nam-ov-dot{width:10px;height:10px;border-radius:50%;background:var(--pd);box-shadow:0 0 0 3px rgba(217,149,112,.25);flex-shrink:0;animation:ovPulse 2.4s ease-in-out infinite}
+.nam-ov-dot{width:10px;height:10px;border-radius:50%;background:var(--pd);box-shadow:0 0 0 3px rgba(168,120,200,.25);flex-shrink:0;animation:ovPulse 2.4s ease-in-out infinite}
 .nam-ov-txt{font-size:12.5px;color:var(--ink2);line-height:1.4}
 .nam-ov-txt strong{color:var(--pd2)}
 .day1{
@@ -1118,10 +1120,10 @@ body::after{
 }
 .d1b{
   width:40px;height:40px;border-radius:50%;
-  background:radial-gradient(circle at 35% 30%,#fff7e6,var(--cream));
+  background:radial-gradient(circle at 35% 30%,#fbf4fa,var(--cream));
   color:var(--pd);display:grid;place-items:center;
-  font-family:'Fraunces',serif;font-weight:600;font-size:20px;
-  box-shadow:3px 4px 8px rgba(168,134,100,.3);flex-shrink:0;
+  font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:20px;
+  box-shadow:3px 4px 8px rgba(91,58,125,.3);flex-shrink:0;
 }
 .phases{display:flex;flex-direction:column;gap:10px;margin-top:12px}
 .phase{
@@ -1131,12 +1133,12 @@ body::after{
 }
 .phase:hover{transform:translateX(4px)}
 .ph-orb{width:42px;height:42px;border-radius:50%;flex-shrink:0;margin-top:2px}
-.phase.men .ph-orb{background:radial-gradient(circle at 30% 25%,#fad9d0,var(--rose) 50%,#e5b4a8);box-shadow:3px 4px 8px rgba(229,180,168,.35)}
-.phase.fol .ph-orb{background:radial-gradient(circle at 30% 25%,#fff0d8,var(--cream2) 60%,#d4b88a);box-shadow:3px 4px 8px rgba(168,134,100,.25)}
-.phase.ovu .ph-orb{background:radial-gradient(circle at 30% 25%,#fde3d0,var(--peach) 60%,var(--pd));box-shadow:3px 4px 8px rgba(217,149,112,.35)}
+.phase.men .ph-orb{background:radial-gradient(circle at 30% 25%,#f6d6e2,var(--rose) 50%,#e8b7c8);box-shadow:3px 4px 8px rgba(232,183,200,.35)}
+.phase.fol .ph-orb{background:radial-gradient(circle at 30% 25%,#f3ecf7,var(--cream2) 60%,#d4b88a);box-shadow:3px 4px 8px rgba(91,58,125,.25)}
+.phase.ovu .ph-orb{background:radial-gradient(circle at 30% 25%,#f9e8ee,var(--peach) 60%,var(--pd));box-shadow:3px 4px 8px rgba(168,120,200,.35)}
 .phase.lut .ph-orb{background:radial-gradient(circle at 30% 25%,#dce6ee,var(--blue) 60%,var(--bd));box-shadow:3px 4px 8px rgba(111,139,163,.3)}
 .ph-info .ph-day{font-size:10px;color:var(--ink3);text-transform:uppercase;letter-spacing:.12em;font-weight:700;margin-bottom:2px}
-.ph-info .ph-name{font-family:'Fraunces',serif;font-size:18px;margin-bottom:4px}
+.ph-info .ph-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:18px;margin-bottom:4px}
 .ph-info .ph-desc{font-size:12.5px;color:var(--ink2);line-height:1.55}
 
 /* ── Fertile Calendar ── */
@@ -1150,7 +1152,7 @@ body::after{
 }
 .fcal-nav-btn:hover{transform:scale(1.1);background:var(--surfs)}
 .fcal-nav-btn:active{transform:scale(.92)}
-.fcal-month{font-family:'Fraunces',serif;font-size:18px;font-weight:500;letter-spacing:-.01em}
+.fcal-month{font-family:'Cormorant Garamond',Georgia,serif;font-size:18px;font-weight:500;letter-spacing:-.01em}
 .fcal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
 .fcal-dow{
   text-align:center;font-size:9px;font-weight:700;
@@ -1167,27 +1169,27 @@ body::after{
 .fcal-day.empty{background:transparent;box-shadow:none}
 .fcal-day.normal{background:var(--surf2);box-shadow:var(--ci)}
 .fcal-day.past-men{
-  background:radial-gradient(circle at 35% 30%,#fde8e4,var(--rose) 70%);
-  color:var(--ink);box-shadow:2px 3px 7px rgba(229,180,168,.3);
+  background:radial-gradient(circle at 35% 30%,#fbeef3,var(--rose) 70%);
+  color:var(--ink);box-shadow:2px 3px 7px rgba(232,183,200,.3);
 }
 .fcal-day.fertile{
-  background:linear-gradient(135deg,#fff3e0,var(--peach) 80%);
-  color:var(--ink);box-shadow:2px 3px 8px rgba(217,149,112,.25);
+  background:linear-gradient(135deg,#f6eefa,var(--peach) 80%);
+  color:var(--ink);box-shadow:2px 3px 8px rgba(168,120,200,.25);
 }
 .fcal-day.ovulation{
-  background:radial-gradient(circle at 35% 30%,#ffe8d0,var(--pd) 80%);
+  background:radial-gradient(circle at 35% 30%,#f3e4ee,var(--pd) 80%);
   color:white;
-  box-shadow:3px 5px 12px rgba(217,149,112,.5);
+  box-shadow:3px 5px 12px rgba(168,120,200,.5);
   transform:scale(1.08);
   animation:ovPulse 2.4s ease-in-out infinite;
 }
 @keyframes ovPulse{
-  0%,100%{box-shadow:3px 5px 12px rgba(217,149,112,.5)}
-  50%{box-shadow:3px 5px 18px rgba(217,149,112,.75),0 0 0 3px rgba(217,149,112,.18)}
+  0%,100%{box-shadow:3px 5px 12px rgba(168,120,200,.5)}
+  50%{box-shadow:3px 5px 18px rgba(168,120,200,.75),0 0 0 3px rgba(168,120,200,.18)}
 }
 .fcal-day.next-men{
-  background:radial-gradient(circle at 35% 30%,#fce4e0,var(--rose) 60%,#e0a098);
-  color:var(--ink);box-shadow:2px 3px 7px rgba(229,180,168,.3);
+  background:radial-gradient(circle at 35% 30%,#fbeef3,var(--rose) 60%,#d99ab2);
+  color:var(--ink);box-shadow:2px 3px 7px rgba(232,183,200,.3);
 }
 .fcal-day.today-mark{
   outline:2px solid var(--pd2);outline-offset:1px;
@@ -1202,7 +1204,7 @@ body::after{
 .fcal-leg-dot.men{background:var(--rose)}
 .fcal-leg-dot.fert{background:var(--peach)}
 .fcal-leg-dot.ov{background:var(--pd)}
-.fcal-leg-dot.nmen{background:#e0a098}
+.fcal-leg-dot.nmen{background:#d99ab2}
 
 /* Checklist */
 .chk-prog{height:6px;background:var(--surf2);border-radius:var(--pill);box-shadow:var(--ci);overflow:hidden;margin-bottom:6px}
@@ -1215,8 +1217,8 @@ body::after{
   width:100%;gap:10px;min-height:56px;
   transition:background .2s;
 }
-.chk-head:hover{background:rgba(168,134,100,.05)}
-.chk-head-title{font-family:'Fraunces',serif;font-size:17px;font-weight:500;color:var(--ink);text-align:left;line-height:1.2}
+.chk-head:hover{background:rgba(91,58,125,.05)}
+.chk-head-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:17px;font-weight:500;color:var(--ink);text-align:left;line-height:1.2}
 .chk-head-r{display:flex;align-items:center;gap:8px;font-size:11px;color:var(--ink3);flex-shrink:0;font-weight:600}
 .mini-bar{height:4px;width:44px;background:var(--surf2);border-radius:var(--pill);overflow:hidden}
 .mini-bar-fill{height:100%;background:linear-gradient(90deg,var(--peach),var(--pd));border-radius:var(--pill);transition:width .4s cubic-bezier(.22,.68,0,1)}
@@ -1238,8 +1240,8 @@ body::after{
   transition:all .25s cubic-bezier(.22,.68,0,1.4);
 }
 .chk-box.on{
-  background:radial-gradient(circle at 30% 25%,#fde3d0,var(--peach) 60%,var(--pd));
-  box-shadow:2px 3px 5px rgba(217,149,112,.35);color:var(--ink);
+  background:radial-gradient(circle at 30% 25%,#f9e8ee,var(--peach) 60%,var(--pd));
+  box-shadow:2px 3px 5px rgba(168,120,200,.35);color:var(--ink);
   transform:scale(1.1);
 }
 /* Checkbox dos exames usa a cor azul da paleta, pra não repetir o
@@ -1250,8 +1252,8 @@ body::after{
   box-shadow:2px 3px 5px rgba(111,139,163,.35);color:var(--ink);
 }
 [data-girl] .exm-chk.on{
-  background:radial-gradient(circle at 30% 25%,#fde3d0,var(--peach) 60%,var(--pd));
-  box-shadow:2px 3px 5px rgba(217,149,112,.35);
+  background:radial-gradient(circle at 30% 25%,#f9e8ee,var(--peach) 60%,var(--pd));
+  box-shadow:2px 3px 5px rgba(168,120,200,.35);
 }
 .chk-box.off{background:var(--surf2);box-shadow:var(--ci);border:1.5px solid var(--ink3)}
 .chk-txt{font-size:14px;font-weight:500;flex:1;line-height:1.35;color:var(--ink);transition:color .2s}
@@ -1264,7 +1266,7 @@ body::after{
   padding:10px 14px;background:var(--surf2);border-radius:16px;box-shadow:var(--ci);
   transition:background .3s;
 }
-.di-idx{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fad9d0,var(--rose) 60%,#e5b4a8);color:white;display:grid;place-items:center;font-size:11px;font-weight:700;flex-shrink:0}
+.di-idx{width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#f6d6e2,var(--rose) 60%,#e8b7c8);color:white;display:grid;place-items:center;font-size:11px;font-weight:700;flex-shrink:0}
 .di-inp{background:transparent;border:none;font-family:inherit;font-size:16px;color:var(--ink);outline:none;min-width:0;width:100%;transition:color .3s}
 .di-inp::placeholder{color:var(--ink3);font-size:14px}
 .di-gap{font-size:11px;color:var(--ink2);background:var(--surf);border-radius:var(--pill);padding:4px 10px;white-space:nowrap;box-shadow:var(--cs)}
@@ -1282,30 +1284,40 @@ body::after{
 .cs{background:var(--surf);border-radius:14px;padding:12px;text-align:center;box-shadow:var(--cs);transition:var(--trans)}
 .cs:hover{transform:translateY(-2px)}
 .cs .lbl{margin-bottom:4px}
-.cs .val{font-family:'Fraunces',serif;font-size:22px;font-variant-numeric:tabular-nums}
+.cs .val{font-family:'Cormorant Garamond',Georgia,serif;font-size:22px;font-variant-numeric:tabular-nums}
 .hidden{display:none!important}
 
-/* ── Bottom Nav ── */
+/* ── Bottom Nav (5 abas, padrão Baby MK) ── */
 .bottom-nav{
   position:fixed;bottom:0;left:0;right:0;height:var(--nav-h);
-  background:var(--surf);
-  box-shadow:0 -8px 24px rgba(58,46,42,.12),0 -1px 0 rgba(58,46,42,.06);
-  display:grid;grid-template-columns:repeat(7,1fr);z-index:100;
+  background:var(--surfs);
+  box-shadow:0 -8px 24px rgba(91,58,125,.10),0 -1px 0 var(--line);
+  display:grid;grid-template-columns:repeat(5,1fr);z-index:100;
   padding:0 6px;padding-bottom:env(safe-area-inset-bottom);
   transition:background .3s,box-shadow .3s;
 }
 .nav-btn{
-  border:none;background:transparent;
-  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
-  cursor:pointer;font-family:inherit;padding:8px 2px;
-  transition:var(--trans);border-radius:14px;margin:6px 1px;
+  border:none;background:transparent;color:var(--ink3);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  cursor:pointer;font-family:inherit;padding:6px 2px;
+  transition:var(--trans);border-radius:16px;margin:6px 2px;
 }
-.nav-btn .nav-ico{font-size:20px;line-height:1;transition:transform .22s cubic-bezier(.22,.68,0,1.4)}
-.nav-btn .nav-lbl{font-size:9px;font-weight:700;color:var(--ink3);letter-spacing:.02em;transition:color .2s}
-.nav-btn:hover .nav-ico{transform:translateY(-2px) scale(1.1)}
-.nav-btn.on .nav-lbl{color:var(--pd2)}
-.nav-btn.on .nav-ico{transform:scale(1.12)}
-.nav-btn:active{transform:scale(.92)}
+.nav-btn .nav-svg{transition:transform .22s cubic-bezier(.22,.68,0,1.4)}
+.nav-btn .nav-lbl{font-size:10.5px;font-weight:700;letter-spacing:.01em}
+.nav-btn.on{color:var(--pd2);background:var(--lilac-soft)}
+.nav-btn.on .nav-svg{transform:scale(1.1)}
+.nav-btn:active{transform:scale(.94)}
+
+/* ── Sub-abas (dentro de Listas e Perfil, e filtro de Exames) ── */
+.subseg{display:flex;gap:6px;margin:4px 16px 14px;padding:5px;border-radius:var(--pill);background:var(--surf);box-shadow:var(--ci);overflow-x:auto;scrollbar-width:none}
+.subseg::-webkit-scrollbar{display:none}
+.subseg button{flex:1 0 auto;border:none;background:transparent;color:var(--ink2);font-family:inherit;font-size:13px;font-weight:700;padding:9px 14px;border-radius:var(--pill);cursor:pointer;white-space:nowrap;transition:var(--trans)}
+.subseg button.on{background:var(--btn-grad);color:var(--btn-ink);box-shadow:var(--cs)}
+
+/* ── Quais blocos aparecem em cada aba ── */
+#app[data-sec="ig"] #pregResult>:not([data-sec="ig"]),
+#app[data-sec="mon"] #pregResult>:not([data-sec="mon"]){display:none}
+#app[data-tab="listas"] #noResult,#app:not([data-tab="listas"]) #fertEmpty,#app[data-tab="inicio"] #fertResult,#app[data-tab="inicio"] #noResult,#app[data-tab="monitorar"] #fertResult,#app[data-tab="listas"] #pregResult{display:none}
 
 /* ── About ── */
 footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);letter-spacing:.06em}
@@ -1313,7 +1325,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
 .about-hero::before{
   content:'';position:absolute;top:-60px;left:50%;transform:translateX(-50%);
   width:220px;height:220px;border-radius:50%;
-  background:radial-gradient(circle,rgba(217,149,112,.28),transparent 70%);
+  background:radial-gradient(circle,rgba(168,120,200,.28),transparent 70%);
   pointer-events:none;
 }
 .about-avatar-ring{
@@ -1324,22 +1336,22 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
 }
 .about-avatar{
   width:100%;height:100%;border-radius:50%;overflow:hidden;position:relative;
-  background:radial-gradient(circle at 35% 30%,#fde3d0,var(--peach) 60%,var(--pd));
+  background:radial-gradient(circle at 35% 30%,#f9e8ee,var(--peach) 60%,var(--pd));
   display:flex;align-items:center;justify-content:center;
   box-shadow:inset 2px 3px 6px rgba(0,0,0,.08);
 }
 .about-avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.about-avatar .mono{font-family:'Fraunces',serif;font-size:36px;font-weight:500;color:#fff8ef;letter-spacing:-.02em}
-.about-name{font-family:'Fraunces',serif;font-size:25px;font-weight:500;letter-spacing:-.02em;color:var(--ink);position:relative}
+.about-avatar .mono{font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;font-weight:500;color:#fffdf9;letter-spacing:-.02em}
+.about-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:25px;font-weight:500;letter-spacing:-.02em;color:var(--ink);position:relative}
 .about-role{font-size:12.5px;color:var(--ink2);margin-top:5px;font-weight:600;letter-spacing:.01em}
 .about-loc{font-size:11.5px;color:var(--ink3);margin-top:4px;letter-spacing:.01em}
 .about-loc a{color:var(--pd2);text-decoration:none;font-weight:700}
 .about-badges{display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin:18px 0 2px}
 .about-badge{
   font-size:10.5px;font-weight:700;color:var(--pd2);
-  background:linear-gradient(135deg,#fde3d0,var(--peach) 90%);
+  background:linear-gradient(135deg,#f9e8ee,var(--peach) 90%);
   padding:5px 12px;border-radius:var(--pill);
-  box-shadow:1px 2px 5px rgba(217,149,112,.25);
+  box-shadow:1px 2px 5px rgba(168,120,200,.25);
 }
 [data-dark] .about-badge{color:#2a180f}
 .about-links{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap;justify-content:center}
@@ -1348,7 +1360,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
   color:var(--ink);background:var(--surf2);padding:10px 17px;border-radius:var(--pill);
   box-shadow:var(--cs);text-decoration:none;transition:var(--trans);
 }
-.about-link:hover{transform:translateY(-2px);box-shadow:6px 8px 18px rgba(168,134,100,.22)}
+.about-link:hover{transform:translateY(-2px);box-shadow:6px 8px 18px rgba(91,58,125,.22)}
 .about-link:active{transform:scale(.96)}
 .about-link .ico{font-size:13px}
 .about-bio{font-size:13.5px;color:var(--ink2);line-height:1.7;text-align:left;background:var(--surf2);border-radius:16px;padding:16px 18px;box-shadow:var(--ci)}
@@ -1373,7 +1385,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
 .home-avatar{
   width:44px;height:44px;border-radius:50%;flex-shrink:0;
   background:linear-gradient(135deg,var(--pd),var(--pd2));color:var(--cream);
-  display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:600;font-size:16px;
+  display:grid;place-items:center;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:16px;
   box-shadow:var(--cs);
 }
 .home-hero-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:4px}
@@ -1401,7 +1413,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
 .home-mini{padding:16px;margin-bottom:0;cursor:pointer;transition:var(--trans);border:none;text-align:left;font-family:inherit}
 .home-mini:hover{transform:translateY(-2px)}
 .home-mini:active{transform:scale(.97)}
-.home-mini-title{font-family:'Fraunces',serif;font-size:15px;font-weight:500;color:var(--ink);line-height:1.3;margin-top:2px}
+.home-mini-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:15px;font-weight:500;color:var(--ink);line-height:1.3;margin-top:2px}
 .home-mini-sub{font-size:11.5px;color:var(--ink3);margin-top:4px;line-height:1.4}
 
 .home-quick-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -1424,7 +1436,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
 #splash.out{opacity:0;pointer-events:none}
 #splash::before,#splash::after{content:"";position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;pointer-events:none}
 #splash::before{width:70vmin;height:70vmin;left:-22vmin;top:-18vmin;background:#d9c2e6;animation:splashDrift 7s ease-in-out infinite alternate}
-#splash::after{width:64vmin;height:64vmin;right:-20vmin;bottom:-16vmin;background:#f1d3b3;animation:splashDrift 8s ease-in-out infinite alternate-reverse}
+#splash::after{width:64vmin;height:64vmin;right:-20vmin;bottom:-16vmin;background:#e7dcf3;animation:splashDrift 8s ease-in-out infinite alternate-reverse}
 #splash .sp-logo{position:relative;width:min(72vw,330px);filter:drop-shadow(0 10px 22px rgba(110,70,130,.22));
   transform-origin:50% 60%;
   animation:splashIn 1.1s cubic-bezier(.2,.8,.2,1) both,splashTilt 3.3s ease-in-out 1.2s both}
@@ -1487,7 +1499,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
 <div class="onb-overlay show" id="authOverlay">
   <div class="onb-sheet" style="max-width:340px">
     <div class="onb-ico">🤍</div>
-    <div class="onb-title" id="authTitle">Entrar no DUO-MK</div>
+    <div class="onb-title" id="authTitle">Entrar no Baby MK-DUO</div>
     <div class="onb-desc" id="authDesc">Crie sua conta pra guardar os dados da sua gestação com segurança — mesmo se trocar de celular.</div>
     <div class="field" style="text-align:left">
       <label>E-mail</label>
@@ -1499,7 +1511,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
     </div>
     <label class="auth-consent-label hidden" id="authConsentField">
       <input type="checkbox" id="authConsentCheck">
-      Li e entendi que o DUO-MK é educacional e não substitui acompanhamento médico, e concordo com a <a href="politica.html" target="_blank" rel="noopener" onclick="event.stopPropagation()">Política de Privacidade</a>.
+      Li e entendi que o Baby MK-DUO é educacional e não substitui acompanhamento médico, e concordo com a <a href="politica.html" target="_blank" rel="noopener" onclick="event.stopPropagation()">Política de Privacidade</a>.
     </label>
     <div id="authError" style="color:var(--alert);font-size:12.5px;margin-bottom:10px;display:none"></div>
     <button class="btn-calc" id="authSubmitBtn" style="margin-bottom:10px">Entrar</button>
@@ -1508,7 +1520,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
 </div>
 <div id="app" style="display:none">
   <div class="hdr">
-    <div class="brand serif">DUO-<span>MK</span></div>
+    <div class="brand serif">Baby <span>MK-DUO</span></div>
     <div class="hdr-actions">
       <button class="dark-btn" id="onbHelpBtn" title="Ver tutorial">?</button>
       <button class="dark-btn" id="darkBtn" title="Alternar tema"><svg viewBox="0 0 24 24" width="20" height="20" fill="var(--peach)" stroke="var(--pd2)" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" style="display:block"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
@@ -1516,7 +1528,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
   </div>
 
   <div class="install-banner" id="installBanner">
-    <div class="install-banner-txt" id="installBannerTxt">📲 Instale o DUO-MK no seu celular</div>
+    <div class="install-banner-txt" id="installBannerTxt">📲 Instale o Baby MK-DUO no seu celular</div>
     <div class="install-banner-actions">
       <span class="install-banner-btn" id="installBannerBtn">Instalar</span>
       <span class="install-banner-close" id="installBannerClose">✕</span>
@@ -1527,6 +1539,8 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
     <div class="trial-banner-txt" id="trialBannerTxt">🎁 Período de teste grátis</div>
     <div class="trial-banner-arrow">→</div>
   </div>
+
+  <div class="subseg hidden" id="subSeg"></div>
 
   <!-- ── Início ── -->
   <div class="page active" id="pg-home">
@@ -1651,7 +1665,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
   <!-- ── Painel ── -->
   <div class="page" id="pg-result">
     <div id="pregResult" class="hidden stagger">
-      <div class="card feat">
+      <div data-sec="ig" class="card feat">
         <div class="lbl" id="resMethod">Resultado</div>
         <div class="card-title" id="resTitle">—</div>
         <div class="ring-wrap">
@@ -1683,7 +1697,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
         <div class="stat-grid" id="statGrid"></div>
       </div>
 
-      <div class="baby-card" id="babyCard">
+      <div data-sec="ig" class="baby-card" id="babyCard">
         <div class="lbl" id="babyWeekLbl">Bebê</div>
         <div class="baby-avg" id="babyAvgSingle">
           <div class="val serif" id="babyPhrase">—</div>
@@ -1797,7 +1811,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
         <div class="baby-dev" id="babyDev"></div>
       </div>
 
-      <div class="card">
+      <div data-sec="ig" class="card">
         <div class="lbl">Timeline</div>
         <div class="card-title">Semana a semana</div>
         <div class="tl-cap"><span>Semanas</span><span>Meses</span></div>
@@ -1811,7 +1825,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
         </div>
       </div>
 
-      <div class="card feat" id="weightCard">
+      <div data-sec="mon" class="card feat" id="weightCard">
         <button class="mon-head" id="weightHead" type="button" aria-expanded="false">
           <div class="mon-head-txt">
             <div class="lbl">⚖️ Saúde materna</div>
@@ -1843,7 +1857,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
         </div>
       </div>
 
-      <div class="card feat" id="bpCard">
+      <div data-sec="mon" class="card feat" id="bpCard">
         <button class="mon-head" id="bpHead" type="button" aria-expanded="false">
           <div class="mon-head-txt">
             <div class="lbl">🩺 Saúde materna</div>
@@ -1873,7 +1887,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
         </div>
       </div>
 
-      <div class="card feat" id="totgCard">
+      <div data-sec="mon" class="card feat" id="totgCard">
         <button class="mon-head" id="totgHead" type="button" aria-expanded="false">
           <div class="mon-head-txt">
             <div class="lbl">🩺 Saúde materna</div>
@@ -1895,7 +1909,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
         </div>
       </div>
 
-      <div class="card feat" id="glicCard">
+      <div data-sec="mon" class="card feat" id="glicCard">
         <button class="mon-head" id="glicHead" type="button" aria-expanded="false">
           <div class="mon-head-txt">
             <div class="lbl">🩸 Saúde materna</div>
@@ -1925,7 +1939,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
         </div>
       </div>
 
-      <div class="card feat" id="kickCard">
+      <div data-sec="mon" class="card feat" id="kickCard">
         <button class="mon-head" id="kickHead" type="button" aria-expanded="false">
           <div class="mon-head-txt">
             <div class="lbl">🤰 Bem-estar fetal</div>
@@ -1947,7 +1961,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
         </div>
       </div>
 
-      <div class="card feat" id="contrCard">
+      <div data-sec="mon" class="card feat" id="contrCard">
         <button class="mon-head" id="contrHead" type="button" aria-expanded="false">
           <div class="mon-head-txt">
             <div class="lbl">💫 Trabalho de parto</div>
@@ -1968,7 +1982,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
         </div>
       </div>
 
-      <div class="card feat">
+      <div data-sec="mon" class="card feat">
         <div class="lbl">📋 Pra levar na consulta</div>
         <div class="card-title">Resumo pro <span class="serif" style="color:var(--pd);font-style:italic">seu obstetra</span></div>
         <div class="helper">Reúne idade gestacional, corionicidade, pressão, glicemia, peso, movimentos e contrações numa tela só — pré-visualize aqui e, se quiser, imprima.</div>
@@ -1981,7 +1995,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
         </div>
       </div>
 
-      <div class="card">
+      <div data-sec="ig" class="card">
         <div class="lbl">Próximos passos</div>
         <div class="card-title">Exames da gestação</div>
         <div style="display:flex;flex-direction:column;gap:10px">
@@ -2030,10 +2044,16 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
       </div>
     </div>
 
+    <div id="fertEmpty" class="card hidden" style="text-align:center;padding:44px 24px">
+      <div style="font-size:44px;margin-bottom:14px">🌸</div>
+      <div class="serif" style="font-size:24px;color:var(--ink2);margin-bottom:8px">Calcule seu período fértil</div>
+      <div style="font-size:14px;color:var(--ink3);line-height:1.6;margin-bottom:18px">Informe as datas das últimas menstruações para ver sua janela de maior fertilidade.</div>
+      <button class="btn-calc" id="fertEmptyBtn" type="button">Ir para Calcular</button>
+    </div>
     <div id="noResult" class="card" style="text-align:center;padding:48px 24px">
       <div style="font-size:48px;margin-bottom:16px">🌸</div>
       <div class="serif" style="font-size:22px;color:var(--ink2);margin-bottom:8px">Nenhum cálculo ainda</div>
-      <div style="font-size:14px;color:var(--ink3);line-height:1.6">Vá até a aba <strong>Calcular</strong> e informe a data para ver seu resultado aqui.</div>
+      <div style="font-size:14px;color:var(--ink3);line-height:1.6">Vá em <strong>Perfil › Calcular</strong> e informe a data para ver seu resultado aqui.</div>
     </div>
   </div>
 
@@ -2198,7 +2218,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
     </div>
     <div class="card">
       <div class="lbl">Sobre o app</div>
-      <div class="card-title" style="font-size:21px;margin-bottom:14px">DUO-<span style="color:var(--pd)">MK</span> <span style="font-size:11px;color:var(--ink3);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-family:inherit">· Calculadora Gestacional</span></div>
+      <div class="card-title" style="font-size:21px;margin-bottom:14px">Baby <span style="color:var(--pd)">MK-DUO</span> <span style="font-size:11px;color:var(--ink3);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-family:inherit">· Calculadora Gestacional</span></div>
       <div class="about-bio">
         <p>App desenvolvido especialmente para <strong>gestação gemelar</strong>: idade gestacional compartilhada, corionicidade, acompanhamento individual dos dois bebês (com discordância de crescimento) e cronograma de exames adaptado, além de período fértil e acompanhamento pré-natal.</p>
         <p style="color:var(--ink3);font-size:12px">⚠️ Os resultados são informativos. Confirme sempre com seu obstetra.</p>
@@ -2207,10 +2227,10 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
     <div class="card">
       <div class="lbl">🔒 Privacidade</div>
       <div class="card-title" style="font-size:18px;margin-bottom:10px">Seus dados <span style="color:var(--pd)" class="serif">são seus</span></div>
-      <div class="helper">Baixe, edite ou apague os dados que o DUO-MK guardou sobre você, e leia a política de privacidade completa.</div>
+      <div class="helper">Baixe, edite ou apague os dados que o Baby MK-DUO guardou sobre você, e leia a política de privacidade completa.</div>
       <button class="kick-tap-btn" id="openPrivacyBtn" style="margin-top:14px">Meus dados & privacidade</button>
     </div>
-    <footer style="padding-bottom:8px">DUO-MK v1 · desenvolvido com carinho por Dra. Morgana Kummer</footer>
+    <footer style="padding-bottom:8px">Baby MK-DUO v1 · desenvolvido com carinho por Dra. Morgana Kummer</footer>
   </div>
 </div>
 
@@ -2234,7 +2254,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
   <div class="exm-sheet" id="premiumSheet">
     <div class="exm-sheet-handle"></div>
     <button class="exm-sheet-close" id="premiumClose">✕</button>
-    <div class="exm-sheet-name">✨ DUO-MK Premium</div>
+    <div class="exm-sheet-name">✨ Baby MK-DUO Premium</div>
     <div class="exm-sheet-note hidden" id="premiumTrialNote"></div>
     <div class="exm-sheet-desc">Desbloqueie o acompanhamento completo da sua gestação gemelar: discordância de crescimento entre os bebês, cronograma de exames adaptado à corionicidade e monitoramento de peso, pressão e curva glicêmica.</div>
     <ul class="exm-sheet-items">
@@ -2258,7 +2278,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
   <div class="exm-sheet" id="installSheet">
     <div class="exm-sheet-handle"></div>
     <button class="exm-sheet-close" id="installClose">✕</button>
-    <div class="exm-sheet-name">📲 Instalar o DUO-MK</div>
+    <div class="exm-sheet-name">📲 Instalar o Baby MK-DUO</div>
     <div class="exm-sheet-desc">Adicione o app à tela de início pra abrir com um toque, em tela cheia, como um aplicativo de verdade.</div>
     <ul class="exm-sheet-items">
       <li>1. Toque no ícone Compartilhar (□ com seta ↑) na barra do Safari</li>
@@ -2350,14 +2370,12 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
 </div>
 
 <!-- Bottom Nav -->
-<nav class="bottom-nav">
-  <button class="nav-btn on" data-page="home"><span class="nav-ico">🏠</span><span class="nav-lbl">Início</span></button>
-  <button class="nav-btn" data-page="calc"><span class="nav-ico">🧮</span><span class="nav-lbl">Calcular</span></button>
-  <button class="nav-btn" data-page="result"><span class="nav-ico">📊</span><span class="nav-lbl">Painel</span></button>
-  <button class="nav-btn" data-page="exames"><span class="nav-ico">🔬</span><span class="nav-lbl">Exames</span></button>
-  <button class="nav-btn" data-page="check"><span class="nav-ico">✅</span><span class="nav-lbl">Checklist</span></button>
-  <button class="nav-btn" data-page="profile"><span class="nav-ico">🧸</span><span class="nav-lbl">Perfil</span></button>
-  <button class="nav-btn" data-page="about"><span class="nav-ico">ℹ️</span><span class="nav-lbl">Sobre</span></button>
+<nav class="bottom-nav" aria-label="Menu principal">
+  <button class="nav-btn on" data-tab="inicio"><svg class="nav-svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8l9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg><span class="nav-lbl">Início</span></button>
+  <button class="nav-btn" data-tab="exames"><svg class="nav-svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M16 3v4M8 3v4M4 11h16"/><path d="M9 16l2 2l4-4"/></svg><span class="nav-lbl">Exames</span></button>
+  <button class="nav-btn" data-tab="monitorar"><svg class="nav-svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2l1 11a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/><path d="M8.5 11.5a3.5 3.5 0 0 1 7 0"/><path d="M12 11.5l1.6-1.8"/></svg><span class="nav-lbl">Monitorar</span></button>
+  <button class="nav-btn" data-tab="listas"><svg class="nav-svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1l2-2"/><path d="M4 12l1 1l2-2"/><path d="M4 18l1 1l2-2"/></svg><span class="nav-lbl">Listas</span></button>
+  <button class="nav-btn" data-tab="perfil"><svg class="nav-svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8a4 4 0 0 0 0 8z"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span class="nav-lbl">Perfil</span></button>
 </nav>
 
 <script>
@@ -2698,7 +2716,7 @@ document.getElementById('darkBtn').addEventListener('click',()=>{
 });
 
 /* ── Perfil (nome + sexo dos bebês, persistido no localStorage) ──
-   DUO-MK é dedicado à gestação gemelar — twins é sempre true, sem opção de
+   Baby MK-DUO é dedicado à gestação gemelar — twins é sempre true, sem opção de
    voltar pra gestação única (isso já existe no MKCalc original). */
 const PROFILE_KEY='mkcalc_profile';
 function loadProfile(){
@@ -2728,6 +2746,7 @@ function applyProfileTheme(){
   let key=null;
   if(a==='menina'&&b==='menina')key='girls';
   else if((a==='menina'&&b==='menino')||(a==='menino'&&b==='menina'))key='mixed';
+  else if(a==='menino'&&b==='menino')key='boys';
   if(key)document.documentElement.setAttribute('data-babies',key);
   else document.documentElement.removeAttribute('data-babies');
 }
@@ -2900,17 +2919,66 @@ applyProfileTheme();
 renderProfileUI();
 updateBabyNameUI();
 
-/* ── Nav ── */
-function goToPage(pg){
-  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.toggle('on',b.dataset.page===pg));
-  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
-  document.getElementById('pg-'+pg).classList.add('active');
-  document.getElementById('app').scrollTop=0;
+/* ── Nav: 5 abas (Início, Exames, Monitorar, Listas, Perfil) ──
+   As antigas 7 telas (home, calc, result, exames, check, profile, about)
+   continuam existindo por baixo, com os mesmos ids — cada aba só escolhe
+   quais mostrar. goToPage() segue aceitando os nomes antigos. */
+const TABS={
+  inicio:{pages:['home','result'],sec:'ig'},
+  exames:{pages:['exames']},
+  monitorar:{pages:['result'],sec:'mon'},
+  listas:{subs:[['check','Checklist'],['fert','Período fértil']]},
+  perfil:{subs:[['profile','Meus dados'],['calc','Calcular'],['about','Sobre']]}
+};
+const SUB_PAGES={check:['check'],fert:['result'],profile:['profile'],calc:['calc'],about:['about']};
+const EXAM_FILTERS=[[null,'Tudo'],['usg','Ultrassons'],['lab','Laboratório'],['vac','Vacinas']];
+let curTabName='inicio',curSub={listas:'check',perfil:'profile'},curExamFilter=null;
+function renderSubSeg(items,activeKey,onPick){
+  const el=document.getElementById('subSeg');
+  if(!items){el.classList.add('hidden');el.innerHTML='';return;}
+  el.classList.remove('hidden');
+  el.innerHTML='';
+  items.forEach(([key,label])=>{
+    const b=document.createElement('button');
+    b.type='button';b.textContent=label;
+    b.classList.toggle('on',key===activeKey);
+    b.addEventListener('click',()=>onPick(key));
+    el.appendChild(b);
+  });
 }
+function goToTab(tab,sub){
+  const app=document.getElementById('app');
+  const t=TABS[tab];
+  curTabName=tab;
+  if(t.subs&&sub)curSub[tab]=sub;
+  let pages=t.pages,sec=t.sec||'';
+  if(t.subs){pages=SUB_PAGES[curSub[tab]];sec=''}
+  app.dataset.tab=tab;app.dataset.sec=sec;
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));
+  document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',pages.includes(p.id.replace('pg-',''))));
+  document.getElementById('fertEmpty').classList.toggle('hidden',!(tab==='listas'&&curSub.listas==='fert'&&document.getElementById('fertResult').classList.contains('hidden')));
+  if(t.subs)renderSubSeg(t.subs,curSub[tab],k=>goToTab(tab,k));
+  else if(tab==='exames')renderSubSeg(EXAM_FILTERS,curExamFilter,k=>{curExamFilter=k;filterExamGuide(k);});
+  else renderSubSeg(null);
+  app.scrollTop=0;
+}
+function goToPage(pg){
+  const map={home:['inicio'],exames:['exames'],check:['listas','check'],profile:['perfil','profile'],calc:['perfil','calc'],about:['perfil','about']};
+  if(pg==='result'){
+    const fertShown=!document.getElementById('fertResult').classList.contains('hidden');
+    return fertShown?goToTab('listas','fert'):goToTab('monitorar');
+  }
+  const m=map[pg]||['inicio'];
+  goToTab(m[0],m[1]);
+}
+document.getElementById('fertEmptyBtn').addEventListener('click',()=>{
+  goToTab('perfil','calc');
+  const t=document.querySelector('.ctab[data-tab="fertil"]');if(t)t.click();
+});
 document.querySelectorAll('.nav-btn').forEach(btn=>{
   btn.addEventListener('click',()=>{
-    goToPage(btn.dataset.page);
-    if(btn.dataset.page==='exames')filterExamGuide(null);
+    goToTab(btn.dataset.tab);
+    if(btn.dataset.tab==='exames'){curExamFilter=null;filterExamGuide(null);renderSubSeg(EXAM_FILTERS,null,k=>{curExamFilter=k;filterExamGuide(k);});}
   });
 });
 
@@ -2948,6 +3016,8 @@ function filterExamGuide(category){
   const twinCard=document.getElementById('exmTwinCard');
   twinCard.classList.toggle('hidden',twinCard.dataset.avail!=='1'||(!!category&&category!=='usg'));
   document.getElementById('exmShowAllBtn').classList.toggle('hidden',!category);
+  curExamFilter=category||null;
+  if(curTabName==='exames')renderSubSeg(EXAM_FILTERS,curExamFilter,k=>{curExamFilter=k;filterExamGuide(k);});
 }
 document.querySelectorAll('.exm-cta[data-page]').forEach(cta=>{
   cta.addEventListener('click',()=>{
@@ -3401,7 +3471,7 @@ document.getElementById('homeAgendaCard').addEventListener('click',()=>{
 });
 document.getElementById('homeChecklistCard').addEventListener('click',()=>goToPage('check'));
 function openResultSection(cardId,headId,bodyId,chevId){
-  goToPage('result');
+  goToTab('monitorar');
   requestAnimationFrame(()=>{
     const body=document.getElementById(bodyId);
     if(!body.classList.contains('open')){
@@ -4770,7 +4840,7 @@ function renderResumoBody(){
         <div class="resumo-mast-brand">
           <div class="resumo-mono">DUO</div>
           <div>
-            <div class="resumo-brand">DUO-<span>MK</span></div>
+            <div class="resumo-brand">Baby <span>MK-DUO</span></div>
             <div class="resumo-mast-sub">Acompanhamento gestacional gemelar</div>
           </div>
         </div>
@@ -4818,7 +4888,7 @@ function renderResumoBody(){
         <div class="resumo-disclaimer">⚠️ Os resultados são informativos e não substituem a avaliação do seu obstetra na consulta.</div>
       </div>
       <div class="resumo-ftr">
-        <span>DUO-MK · <b>Acompanhamento gestacional gemelar</b></span>
+        <span>Baby MK-DUO · <b>Acompanhamento gestacional gemelar</b></span>
         <span>${currentUser&&currentUser.email?currentUser.email:'Documento gerado pela paciente'}</span>
       </div>
     </div>`;
@@ -4972,9 +5042,9 @@ document.getElementById('resumoPrintBtn').addEventListener('click',e=>{
 const ONB_KEY='mkcalc_onboarded';
 const TWIN_HEARTS_SVG='<svg width="54" height="32" viewBox="0 0 54 32" xmlns="http://www.w3.org/2000/svg" style="display:block;margin:0 auto"><defs><linearGradient id="lilacHeartGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#4a2e7a"/><stop offset="100%" stop-color="#9b7fd4"/></linearGradient></defs><path fill="url(#lilacHeartGrad)" transform="translate(0,2) scale(1.05)" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/><path fill="url(#lilacHeartGrad)" transform="translate(22,2) scale(1.05)" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>';
 const ONBOARDING_STEPS=[
-  {ico:TWIN_HEARTS_SVG,title:'Bem-vinda ao DUO-MK!',desc:'O app pra acompanhar sua <strong>gestação gemelar</strong>: idade gestacional, os dois bebês, exames adaptados à corionicidade e muito mais.'},
+  {ico:TWIN_HEARTS_SVG,title:'Bem-vinda ao Baby MK-DUO!',desc:'O app pra acompanhar sua <strong>gestação gemelar</strong>: idade gestacional, os dois bebês, exames adaptados à corionicidade e muito mais.'},
   {ico:'📅',title:'Qual sua idade gestacional?',desc:'Você pode informar pela <strong>DUM</strong>, pelo <strong>1º ultrassom</strong> ou pela <strong>DPP</strong>. A partir daí, o app calcula sua idade gestacional sozinho — sempre atualizada, toda vez que você abrir.',cta:'Informar agora',ctaPage:'calc'},
-  {ico:'🧭',title:'Use as abas aqui embaixo',desc:'Calcular, Painel, Exames e Checklist ficam sempre a um toque de distância, na barra de navegação.'},
+  {ico:'🧭',title:'Use as abas aqui embaixo',desc:'Início, Exames, Monitorar, Listas e Perfil ficam sempre a um toque de distância, na barra de navegação. O cálculo da idade gestacional fica em <strong>Perfil › Calcular</strong>.'},
   {ico:'🧸',title:'Personalize na aba Perfil',desc:'Coloque aqui o seu nome completo e data de nascimento (o resumo pra consulta já mostra sua idade automaticamente), o nome e sexo de cada bebê, e a <strong>corionicidade</strong> da gestação — se ainda não souber a corionicidade, dá pra deixar em branco por enquanto.',cta:'Preencher agora',ctaPage:'profile'},
   {ico:'✨',title:'Pronto!',desc:'Você já pode começar. Sempre que quiser rever este tutorial, é só tocar no <span class="onb-help-mark">?</span> lá em cima. Começando uma <strong>nova gestação</strong>? Na aba Perfil tem a opção "Começar nova gestação", que apaga os dados antigos pra você recomeçar do zero.'}
 ];
@@ -5064,7 +5134,7 @@ function setAuthMode(mode){
     document.getElementById('authToggleMode').textContent='Já tenho conta — entrar';
     document.getElementById('authConsentField').classList.remove('hidden');
   }else{
-    document.getElementById('authTitle').textContent='Entrar no DUO-MK';
+    document.getElementById('authTitle').textContent='Entrar no Baby MK-DUO';
     document.getElementById('authDesc').textContent='Crie sua conta pra guardar os dados da sua gestação com segurança — mesmo se trocar de celular.';
     document.getElementById('authSubmitBtn').textContent='Entrar';
     document.getElementById('authToggleMode').textContent='Ainda não tenho conta — criar agora';
@@ -5389,10 +5459,10 @@ function showConsentBar(onAccepted){
   bar.className='consent-bar';
   bar.id='consentBar';
   bar.innerHTML=`
-    <h2>👶 Bem-vinda ao DUO-MK</h2>
-    <p><strong>O DUO-MK é educacional.</strong> Ajuda a acompanhar sua gestação gemelar, mas <strong>nunca substitui seu médico</strong>. Em caso de sangramento, dor ou qualquer urgência, procure atendimento imediatamente.</p>
+    <h2>👶 Bem-vinda ao Baby MK-DUO</h2>
+    <p><strong>O Baby MK-DUO é educacional.</strong> Ajuda a acompanhar sua gestação gemelar, mas <strong>nunca substitui seu médico</strong>. Em caso de sangramento, dor ou qualquer urgência, procure atendimento imediatamente.</p>
     <p>O nome, sexo dos bebês, corionicidade e data base da gestação ficam salvos com segurança na nuvem, associados à sua conta. Os registros do dia a dia (peso, pressão, glicemia, checklist etc.) ficam só neste aparelho.</p>
-    <label><input type="checkbox" id="consentCheck">Li e entendi que o DUO-MK é educacional e não substitui acompanhamento médico.</label>
+    <label><input type="checkbox" id="consentCheck">Li e entendi que o Baby MK-DUO é educacional e não substitui acompanhamento médico.</label>
     <button class="btn-calc" id="consentAcceptBtn" type="button">Aceitar e continuar</button>
     <button class="link-btn" id="consentPolicyBtn" type="button">Ver política completa</button>`;
   document.body.appendChild(bar);
@@ -5400,7 +5470,7 @@ function showConsentBar(onAccepted){
   document.getElementById('consentPolicyBtn').addEventListener('click',()=>window.open('politica.html','_blank'));
   document.getElementById('consentAcceptBtn').addEventListener('click',()=>{
     if(!document.getElementById('consentCheck').checked){
-      showToast('Confirme que entendeu que o DUO-MK não substitui seu médico',2200);
+      showToast('Confirme que entendeu que o Baby MK-DUO não substitui seu médico',2200);
       return;
     }
     try{localStorage.setItem(CONSENT_KEY,JSON.stringify({date:new Date().toISOString(),version:CONSENT_VERSION,accepted:true}));}catch{}
@@ -5461,7 +5531,7 @@ function importUserData(file){
     try{payload=JSON.parse(reader.result);}catch{showToast('Arquivo inválido',2200);return;}
     const data=payload&&payload.dadosNesteAparelho;
     if(!payload||payload.app!=='DUO-MK'||!data||typeof data!=='object'){
-      showToast('Esse arquivo não é um backup do DUO-MK',2600);return;
+      showToast('Esse arquivo não é um backup do Baby MK-DUO',2600);return;
     }
     const skip=[ONB_KEY,INSTALL_DISMISS_KEY];
     const keys=ALL_LOCAL_DATA_KEYS.filter(k=>!skip.includes(k)&&k in data);
@@ -5483,7 +5553,7 @@ function goEditMyData(){
 }
 
 async function eraseAllUserData(){
-  const typed=prompt('Isso apaga PERMANENTEMENTE, neste aparelho, todos os seus dados no DUO-MK: corionicidade, nome e sexo dos dois bebês, data base da gestação, checklist, exames marcados, movimentos, contrações, peso, pressão, curva glicêmica e glicemia diária.\n\nTambém desconecta você e apaga os dados sincronizados na nuvem (corionicidade, nomes, sexos e data base).\n\nDigite APAGAR para confirmar:');
+  const typed=prompt('Isso apaga PERMANENTEMENTE, neste aparelho, todos os seus dados no Baby MK-DUO: corionicidade, nome e sexo dos dois bebês, data base da gestação, checklist, exames marcados, movimentos, contrações, peso, pressão, curva glicêmica e glicemia diária.\n\nTambém desconecta você e apaga os dados sincronizados na nuvem (corionicidade, nomes, sexos e data base).\n\nDigite APAGAR para confirmar:');
   if(typed==null)return;
   if(typed.trim().toUpperCase()!=='APAGAR'){showToast('Confirmação incorreta, nada foi apagado',2000);return;}
 
@@ -5502,11 +5572,11 @@ function renderPrivacySheetBody(){
   document.getElementById('privacySheetBody').innerHTML=`
     <div class="exm-sheet-name">🔒 Meus dados &amp; privacidade</div>
     <div class="privacy-note"><strong>⚠️ Emergência?</strong> Em caso de sangramento, dor ou qualquer urgência, vá ao hospital — não espere resposta por aqui.</div>
-    <div class="exm-sheet-desc">O DUO-MK guarda os dados que você digita neste aparelho. Corionicidade, nome e sexo dos dois bebês e data base da gestação também ficam salvos na nuvem, associados à sua conta.</div>
+    <div class="exm-sheet-desc">O Baby MK-DUO guarda os dados que você digita neste aparelho. Corionicidade, nome e sexo dos dois bebês e data base da gestação também ficam salvos na nuvem, associados à sua conta.</div>
 
     <div class="privacy-block">
       <h3>📥 Baixar meus dados</h3>
-      <p>Recebe um arquivo com tudo que o DUO-MK guardou sobre você, neste aparelho e na nuvem.</p>
+      <p>Recebe um arquivo com tudo que o Baby MK-DUO guardou sobre você, neste aparelho e na nuvem.</p>
       <button class="btn-calc" id="privacyExportBtn" type="button">Baixar meus dados (JSON)</button>
     </div>
 
