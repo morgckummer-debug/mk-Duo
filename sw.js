@@ -1,4 +1,4 @@
-const CACHE_NAME='duomk-v8';
+const CACHE_NAME='duomk-v9';
 const CORE_ASSETS=[
   './manifest.webmanifest',
   './icon.png'

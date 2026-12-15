@@ -127,6 +127,8 @@ body::after{
 .hdr{display:flex;align-items:center;justify-content:space-between;padding:16px 20px 10px}
 .brand{font-family:'Cormorant Garamond',Georgia,serif;font-size:29px;font-weight:600;letter-spacing:-.01em;transition:color .3s}
 .brand span{color:var(--pd)}
+.brand{display:flex;align-items:center;gap:8px}
+.brand-mark{height:44px;width:auto;display:block}
 .hdr-actions{display:flex;gap:8px}
 .dark-btn{
   width:40px;height:40px;border-radius:50%;border:none;
@@ -1437,7 +1439,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
 #splash::before,#splash::after{content:"";position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;pointer-events:none}
 #splash::before{width:70vmin;height:70vmin;left:-22vmin;top:-18vmin;background:#d9c2e6;animation:splashDrift 7s ease-in-out infinite alternate}
 #splash::after{width:64vmin;height:64vmin;right:-20vmin;bottom:-16vmin;background:#e7dcf3;animation:splashDrift 8s ease-in-out infinite alternate-reverse}
-#splash .sp-logo{position:relative;width:min(72vw,330px);filter:drop-shadow(0 10px 22px rgba(110,70,130,.22));
+#splash .sp-logo{position:relative;width:min(82vw,400px);filter:drop-shadow(0 10px 22px rgba(110,70,130,.22));
   transform-origin:50% 60%;
   animation:splashIn 1.1s cubic-bezier(.2,.8,.2,1) both,splashTilt 3.3s ease-in-out 1.2s both}
 #splash .sp-logo img{width:100%;height:auto;display:block}
@@ -1477,8 +1479,8 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
 </style>
 </head>
 <body>
-<div id="splash" role="img" aria-label="MK·DUO">
-  <div class="sp-logo"><img src="splash-logo.png" alt="MK·DUO" decoding="async"></div>
+<div id="splash" role="img" aria-label="Baby MK-DUO — Sua gestação gemelar">
+  <div class="sp-logo"><img src="splash-logo.png" alt="Baby MK-DUO — Sua gestação gemelar" decoding="async"></div>
   <div class="sp-sub"><span>Dra. Morgana Kummer · Medicina Fetal</span></div>
   <div class="sp-bar"><i></i></div>
 </div>
@@ -1498,7 +1500,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
      aparece normalmente. -->
 <div class="onb-overlay show" id="authOverlay">
   <div class="onb-sheet" style="max-width:340px">
-    <div class="onb-ico">🤍</div>
+    <img src="splash-logo.png" alt="Baby MK-DUO — Sua gestação gemelar" style="width:78%;max-width:260px;height:auto;display:block;margin:0 auto 14px">
     <div class="onb-title" id="authTitle">Entrar no Baby MK-DUO</div>
     <div class="onb-desc" id="authDesc">Crie sua conta pra guardar os dados da sua gestação com segurança — mesmo se trocar de celular.</div>
     <div class="field" style="text-align:left">
@@ -1520,7 +1522,7 @@ footer{text-align:center;padding:8px 16px 0;font-size:10px;color:var(--ink3);let
 </div>
 <div id="app" style="display:none">
   <div class="hdr">
-    <div class="brand serif">Baby <span>MK-DUO</span></div>
+    <div class="brand serif"><img class="brand-mark" src="logo-mark.png" alt="" width="34" height="37">Baby <span>MK-DUO</span></div>
     <div class="hdr-actions">
       <button class="dark-btn" id="onbHelpBtn" title="Ver tutorial">?</button>
       <button class="dark-btn" id="darkBtn" title="Alternar tema"><svg viewBox="0 0 24 24" width="20" height="20" fill="var(--peach)" stroke="var(--pd2)" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" style="display:block"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
